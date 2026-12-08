@@ -1,0 +1,7 @@
+mkdir airflow-tutorial && cd airflow-tutorial	2	0
+curl -LfO 'https://airflow.apache.org/docs/apache-airflow/3.4.0/docker-compose.yaml'	264	0
+mkdir -p ./dags ./logs ./plugins ./config	3	0
+echo "AIRFLOW_UID=50000" > .env	1	0
+docker compose up airflow-init 2>&1 | grep -v FERNET | tail -25	64425	0
+docker compose up -d 2>&1 | grep -v FERNET	46099	0
+docker compose ps --format 'table {{.Service}}\t{{.Status}}' | grep -v FERNET	148	0
