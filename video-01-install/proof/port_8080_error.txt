@@ -1,0 +1,36 @@
+time="2026-12-09T02:06:44+05:30" level=warning msg="The \"FERNET_KEY\" variable is not set. Defaulting to a blank string."
+time="2026-12-09T02:06:44+05:30" level=warning msg="The \"FERNET_KEY\" variable is not set. Defaulting to a blank string."
+time="2026-12-09T02:06:44+05:30" level=warning msg="The \"FERNET_KEY\" variable is not set. Defaulting to a blank string."
+time="2026-12-09T02:06:44+05:30" level=warning msg="The \"FERNET_KEY\" variable is not set. Defaulting to a blank string."
+time="2026-12-09T02:06:44+05:30" level=warning msg="The \"FERNET_KEY\" variable is not set. Defaulting to a blank string."
+time="2026-12-09T02:06:44+05:30" level=warning msg="The \"FERNET_KEY\" variable is not set. Defaulting to a blank string."
+time="2026-12-09T02:06:44+05:30" level=warning msg="The \"FERNET_KEY\" variable is not set. Defaulting to a blank string."
+time="2026-12-09T02:06:44+05:30" level=warning msg="The \"FERNET_KEY\" variable is not set. Defaulting to a blank string."
+time="2026-12-09T02:06:44+05:30" level=warning msg="The \"FERNET_KEY\" variable is not set. Defaulting to a blank string."
+ Network second_default Creating 
+ Volume second_postgres-db-volume Creating 
+ Volume second_postgres-db-volume Created 
+ Network second_default Created 
+ Container second-redis-1 Creating 
+ Container second-postgres-1 Creating 
+ Container second-redis-1 Created 
+ Container second-postgres-1 Created 
+ Container second-airflow-init-1 Creating 
+ Container second-airflow-init-1 Created 
+ Container second-airflow-apiserver-1 Creating 
+ Container second-airflow-apiserver-1 Created 
+ Container second-postgres-1 Starting 
+ Container second-redis-1 Starting 
+ Container second-postgres-1 Started 
+ Container second-postgres-1 Waiting 
+ Container second-redis-1 Started 
+ Container second-redis-1 Waiting 
+ Container second-postgres-1 Healthy 
+ Container second-redis-1 Healthy 
+ Container second-airflow-init-1 Starting 
+ Container second-airflow-init-1 Started 
+ Container second-airflow-init-1 Waiting 
+ Container second-airflow-init-1 Exited 
+ Container second-airflow-apiserver-1 Starting 
+ Container second-airflow-apiserver-1 Error response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint second-airflow-apiserver-1 (1903d48d90815cc58660102ea5cf24632584a82f53f0ab529226d359889c7083): Bind for 0.0.0.0:8080 failed: port is already allocated 
+Error response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint second-airflow-apiserver-1 (1903d48d90815cc58660102ea5cf24632584a82f53f0ab529226d359889c7083): Bind for 0.0.0.0:8080 failed: port is already allocated

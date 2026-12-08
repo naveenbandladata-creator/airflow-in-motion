@@ -1,0 +1,2 @@
+env file /home/claude/rec/noenv/.env not found: stat /home/claude/rec/noenv/.env: no such file or directory
+(exit code 1, docker compose up airflow-init without a .env file, Airflow 3.4.0, 2026-12-09)
