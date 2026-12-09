@@ -23,7 +23,7 @@ def alert(context):
 
 
 @dag(
-    schedule="45 7 * * *",
+    schedule="45 7 * *",
     start_date=pendulum.datetime(2026, 12, 1, tz="Asia/Kolkata"),
     catchup=False,
     default_args={"retries": 0, "on_failure_callback": alert},
