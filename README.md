@@ -23,6 +23,8 @@ Each `video-NN-*` folder has a `README.md` with the commands from the video, cop
 - `tests/` - small test dags (switch them off after use)
 - `proof/` - real output from our runs: logs, query results, screenshots
 
+The dag tests run on GitHub Actions on every push (`.github/workflows/test-dags.yml`).
+
 Numbers in the videos come from these runs ("in our test"), on a small cloud machine, so your timings will differ.
 
 ## Videos (Phase 1: beginner)
@@ -36,7 +38,8 @@ Numbers in the videos come from these runs ("in our test"), on a small cloud mac
 | 6 | IPL pipeline, part 1: download | `ep06-ipl-part1` |
 | 7 | IPL pipeline, part 2: load into Postgres and check | `ep07-ipl-part2` |
 | 8 | Retries, Clear and backfill | `ep08-retries-backfills` |
-| 9-11 | Alerts and tests, resume project, errors clinic | coming |
+| 9 | Alerts, data checks and tests | `ep09-alerts-checks-tests` |
+| 10-11 | Resume project and interview questions, errors clinic | coming |
 
 ## Notes
 - Airflow runs here through the **official Docker Compose file** from the Airflow docs. The docs say it is for learning and exploration, not for production.
