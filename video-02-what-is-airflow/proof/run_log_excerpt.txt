@@ -1,0 +1,6 @@
+Real run on Airflow 3.4.0, 2026-12-09, run id manual__2026-12-09T14:15:43.504739+00:00 (times UTC)
+
+download_sales  try 1  14:15:45  downloaded 5 rows
+clean_sales     try 1  14:15:46  Task failed with exception: Sales server did not answer (simulated, first try only)
+clean_sales     try 2  14:16:07  kept 4 of 5 rows          (retry_delay = 20 s)
+update_report   try 1  14:16:09  REPORT: total sales = 725
