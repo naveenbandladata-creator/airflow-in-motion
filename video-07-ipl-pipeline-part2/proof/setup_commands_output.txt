@@ -1,0 +1,8 @@
+$ docker compose exec postgres psql -U airflow -c "CREATE DATABASE ipl;"
+CREATE DATABASE
+$ docker compose exec airflow-scheduler airflow connections add ipl_postgres --conn-uri postgresql://airflow:airflow@postgres:5432/ipl
+Successfully added `conn_id`=ipl_postgres
+conn_id      | conn_type | host     | login   | port | extra
+=============+===========+==========+=========+======+======
+ipl_postgres | postgres  | postgres | airflow | 5432 | {}   
+                                                            

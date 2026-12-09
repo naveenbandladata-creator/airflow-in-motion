@@ -1,0 +1,27 @@
+$ select count(*) from matches
+ count 
+-------
+  1243
+(1 row)
+
+$ top player-of-the-match awards
+ player_of_match | awards 
+-----------------+--------
+ AB de Villiers  |     25
+ CH Gayle        |     22
+ V Kohli         |     22
+ RG Sharma       |     21
+ MS Dhoni        |     18
+(5 rows)
+
+$ IPL finals: winners
+           winner            | titles 
+-----------------------------+--------
+ Chennai Super Kings         |      5
+ Mumbai Indians              |      5
+ Kolkata Knight Riders       |      3
+ Royal Challengers Bengaluru |      2
+ Deccan Chargers             |      1
+ Gujarat Titans              |      1
+(6 rows)
+
