@@ -9,27 +9,34 @@ The series takes you from "what is Airflow?" to a working, tested pipeline, then
 - You do not need to know Airflow, Docker or Postgres. The first videos explain them.
 
 ## How to follow along
-Every video has its own folder and its own tag. To get the exact state shown in a video:
+Every video has its own folder, and its own branch that keeps the exact state shown in that video:
 
 ```bash
 git clone https://github.com/naveenbandladata-creator/airflow-in-motion.git
 cd airflow-in-motion
-git checkout v01-install     # the tag for video 1
+git checkout ep01-install     # the branch for video 1
 ```
 
-Each `video-NN-*` folder has:
-- `README.md` - the commands from the video, copy-paste ready
-- `exercise.md` - a small task to try yourself (do it before you open the solution)
-- `solution.md` - the answer, with the real output we saw
-- `troubleshooting.md` - the errors we actually hit, and how we fixed them
+Each `video-NN-*` folder has a `README.md` with the commands from the video, copy-paste ready, and what happened in our real runs. Depending on the video it also has:
+- `dags/` - the dags used in the video
+- `mistakes/` - broken versions we ran on purpose, to show the real error
+- `tests/` - small test dags (switch them off after use)
+- `proof/` - real output from our runs: logs, query results, screenshots
 
-`proof/epNN/` holds the evidence used in the video: terminal recordings, timings and screenshots from real runs. Numbers in the videos come from these runs ("in our test"), on a small 2-core cloud machine, so your timings will differ.
+Numbers in the videos come from these runs ("in our test"), on a small cloud machine, so your timings will differ.
 
-## Videos
-| # | Video | Tag | Status |
-|---|---|---|---|
-| 1 | Install Apache Airflow 3 for free (Docker) | `v01-install` | in production |
-| 2-31 | See the playlist plan in the channel | | planned |
+## Videos (Phase 1: beginner)
+| # | Video | Branch |
+|---|---|---|
+| 1 | Install Apache Airflow 3 (Docker) | `ep01-install` |
+| 2 | What is Airflow | `ep02-what-is-airflow` |
+| 3 | Your first dag, from an empty file | `ep03-first-dag` |
+| 4 | Tour of the Airflow UI | `ep04-ui-tour` |
+| 5 | Schedules | `ep05-schedules` |
+| 6 | IPL pipeline, part 1: download | `ep06-ipl-part1` |
+| 7 | IPL pipeline, part 2: load into Postgres and check | `ep07-ipl-part2` |
+| 8 | Retries, Clear and backfill | `ep08-retries-backfills` |
+| 9-11 | Alerts and tests, resume project, errors clinic | coming |
 
 ## Notes
 - Airflow runs here through the **official Docker Compose file** from the Airflow docs. The docs say it is for learning and exploration, not for production.

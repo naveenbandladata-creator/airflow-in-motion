@@ -1,0 +1,13 @@
+    day     | matches |                                                    results                                                    
+------------+---------+---------------------------------------------------------------------------------------------------------------
+ 2026-05-24 |       2 | Rajasthan Royals vs Mumbai Indians: Rajasthan Royals; Delhi Capitals vs Kolkata Knight Riders: Delhi Capitals
+ 2026-05-25 |       0 | no match
+ 2026-05-26 |       1 | Royal Challengers Bengaluru vs Gujarat Titans: Royal Challengers Bengaluru
+ 2026-05-27 |       1 | Rajasthan Royals vs Sunrisers Hyderabad: Rajasthan Royals
+ 2026-05-28 |       0 | no match
+ 2026-05-29 |       1 | Rajasthan Royals vs Gujarat Titans: Gujarat Titans
+ 2026-05-30 |       0 | no match
+ 2026-05-31 |       1 | Gujarat Titans vs Royal Challengers Bengaluru: Royal Challengers Bengaluru
+ 2026-12-09 |       0 | no match
+(9 rows)
+
