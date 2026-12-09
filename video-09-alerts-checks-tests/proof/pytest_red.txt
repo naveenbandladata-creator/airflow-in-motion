@@ -1,0 +1,9 @@
+    raise CroniterBadCronError(
+========================= 2 failed, 2 passed in 2.57s ==========================
+FAILED tests/test_dags.py::test_all_dags_loaded - AssertionError: assert {'ip...
+FAILED tests/test_dags.py::test_no_import_errors - AssertionError: assert {'/...
+croniter.croniter.CroniterBadCronError: Exactly 5, 6 or 7 columns has to be specified for iterator expression.
+tests/test_dags.py::test_all_dags_loaded FAILED                          [ 50%]
+tests/test_dags.py::test_every_dag_has_tags PASSED                       [ 75%]
+tests/test_dags.py::test_ipl_load_order PASSED                           [100%]
+tests/test_dags.py::test_no_import_errors FAILED                         [ 25%]

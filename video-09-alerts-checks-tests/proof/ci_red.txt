@@ -1,0 +1,6 @@
+video-09-alerts-checks-tests/tests/test_dags.py::test_no_import_errors FAILED [ 25%]
+video-09-alerts-checks-tests/tests/test_dags.py::test_all_dags_loaded FAILED [ 50%]
+    raise CroniterBadCronError(
+croniter.croniter.CroniterBadCronError: Exactly 5, 6 or 7 columns has to be specified for iterator expression.
+FAILED video-09-alerts-checks-tests/tests/test_dags.py::test_no_import_errors - AssertionError: assert {'/home/runne... expression.'} == {}
+FAILED video-09-alerts-checks-tests/tests/test_dags.py::test_all_dags_loaded - AssertionError: assert {'ipl_daily_r...'ipl_quality'} <= {'ipl_daily_r...', 'ipl_load'}

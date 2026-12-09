@@ -1,0 +1,20 @@
+name: Test dags
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install Airflow 3.4.0 and pytest
+        run: |
+          pip install "apache-airflow==3.4.0" apache-airflow-providers-postgres pytest \
+            --constraint https://raw.githubusercontent.com/apache/airflow/constraints-3.4.0/constraints-3.12.txt
+      - name: Run the dag tests
+        run: pytest video-09-alerts-checks-tests/tests -v

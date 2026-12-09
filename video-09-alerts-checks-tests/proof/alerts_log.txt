@@ -1,0 +1,17 @@
+2026-12-09 23:34:57 ALERT  dag=ipl_quality  task=check_rules  error=Test failed.
+Query:
+SELECT check_name, check_result FROM (
+    SELECT 'winner_is_a_team' AS check_name, MIN(winner_is_a_team) AS check_result
+    FROM (SELECT CASE WHEN winner IS NULL OR winner IN (team1, team2) THEN 1 ELSE 0 END AS winner_is_a_team
+          FROM matches ) AS sq
+    UNION ALL
+    SELECT 'has_matches' AS check_name, MIN(has_matches) AS check_result
+    FROM (SELECT CASE WHEN COUNT(*) >= 1000 THEN 1 ELSE 0 END AS has_matches
+          FROM matches ) AS sq
+    ) AS check_table
+Results:
+[('winner_is_a_team', 0), ('has_matches', 1)]
+The following tests have failed:
+	Check: winner_is_a_team,
+	Check Values: {'check_statement': 'winner IS NULL OR winner IN (team1, team2)', 'result': '0', 'success': False}
+
