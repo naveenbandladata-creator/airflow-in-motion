@@ -47,6 +47,7 @@ Numbers in the videos come from these runs ("in our test"), on a small cloud mac
 |---|---|---|
 | 12 | Operators, providers and hooks (295,732 IPL balls into Postgres) | `ep12-operators-providers-hooks` |
 | 13 | Templating, params and variables | `ep13-templating-params-variables` |
+| 14 | Branching and trigger rules | `ep14-branching-trigger-rules` |
 
 ## Notes
 - Airflow runs here through the **official Docker Compose file** from the Airflow docs. The docs say it is for learning and exploration, not for production.

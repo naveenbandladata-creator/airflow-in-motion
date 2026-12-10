@@ -1,0 +1,17 @@
+Real runs on Airflow 3.4.0, 2026-12-10 IST. Days are IPL 2026 dates (logical date 08:00 India time).
+
+ipl_day_branch, first version (notify with the default rule all_success):
+  v1_match_day    31 May (the final): load_day success, no_matches skipped, notify SKIPPED   run: success
+  v1_no_match_day 28 May (no match):  load_day skipped, no_matches success, notify SKIPPED   run: success
+
+fixed (notify: none_failed_min_one_success, alert: one_failed):
+  v2_match_day    26 May: "Royal Challengers Bengaluru vs Gujarat Titans: Royal Challengers Bengaluru"
+                  notify success ("report ready for 2026-05-26"), alert skipped           run: success
+  v2_no_match_day 25 May: "2026-05-25: no IPL match, nothing to load", notify success       run: success
+  v2_broken       27 May, break_load=True: load_day failed, notify upstream_failed,
+                  alert success ("ALERT: loading 2026-05-27 failed")                       run: failed
+
+ipl_day_short (@task.short_circuit -> load_day -> clean_up with trigger_rule all_done):
+  sc_match_day     26 May: all success
+  sc_no_match_day  25 May, default:                                load_day skipped, clean_up SKIPPED
+  sc2_no_match_day 28 May, ignore_downstream_trigger_rules=False:  load_day skipped, clean_up success
