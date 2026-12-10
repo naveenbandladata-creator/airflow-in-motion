@@ -50,6 +50,7 @@ Numbers in the videos come from these runs ("in our test"), on a small cloud mac
 | 15 | Dynamic task mapping (one task, 19 IPL seasons) | `ep15-dynamic-task-mapping` |
 | 16 | Task groups, and one dag starting another | `ep16-task-groups-dag-to-dag` |
 | 17 | Sensors and deferrable tasks | `ep17-sensors-deferrable` |
+| 18 | Assets: run a dag when its data is ready | `ep18-assets` |
 | 14 | Branching and trigger rules | `ep14-branching-trigger-rules` |
 
 ## Notes

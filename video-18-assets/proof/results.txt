@@ -1,0 +1,15 @@
+Real runs on Airflow 3.4.0, 11 Dec 2026 (India time)
+
+ipl_refresh_balls, run balls_1:      deliveries table ready: 295732 balls   (ended 00:57:07)
+ipl_leaderboard (nobody triggered it): run type asset_triggered, started 00:57:09
+  started by ipl_balls: from dag ipl_refresh_balls, run balls_1
+  1. V Kohli 9336   2. RG Sharma 7329   3. S Dhawan 6769
+ipl_season_summary (MATCHES & BALLS): did not run after ipl_balls alone
+ipl_refresh_matches, run matches_1:  ended 00:57:57
+ipl_season_summary: started 00:57:58, "both tables fresh: 19 seasons ready"
+
+ipl_refresh_balls, run balls_broken (break_it=true): load_balls failed, "load failed on purpose"
+  ipl_balls still has 1 event; ipl_leaderboard did not run
+
+mistakes/ipl_leaderboard_typo.py (Asset("ipl-balls")):
+  no error; Airflow created a separate asset ipl-balls with no producing task and no events; the dag never ran
