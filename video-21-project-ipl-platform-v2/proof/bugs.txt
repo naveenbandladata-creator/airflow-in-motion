@@ -1,0 +1,14 @@
+Real bugs from building the platform (Airflow 3.4.0, 11 Dec 2026, India time)
+
+1. mistakes/ipl_platform_ingest_list_too_early.py
+   list_files was not downstream of the sensor, so it ran at the start of the run:
+     01:31:50 list_files: Done. Returned value was: []
+     01:32:29 we copied two match files into incoming/platform
+     01:32:52 wait_for_files: Found File .../1535462.json
+   load_match [1] skipped, announce skipped, and the run still said success.
+   Fix: files = list_files(); wait >> tables >> files
+
+2. mistakes/ipl_platform_ingest_count_zero.py
+   load_match printed "... 249 balls loaded" and "... 252 balls loaded", but announce printed "0 match file(s) loaded".
+   load_match returned None, so there was nothing to collect.
+   Fix: return the match id. Next run: "1 match file(s) loaded: ['1535464']"

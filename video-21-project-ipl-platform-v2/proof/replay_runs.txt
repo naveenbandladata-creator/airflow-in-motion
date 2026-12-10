@@ -1,0 +1,93 @@
+sensor state before files: ['deferred']
+files in 01:34:55
+run1_q1_elim_v2 success 01:35:31
+   load_match 0 20:05:24 2026-05-26 Qualifier 1: Royal Challengers Bengaluru vs Gujarat Titans, 249 balls loaded
+   load_match 1 20:05:24 2026-05-27 Eliminator: Rajasthan Royals vs Sunrisers Hyderabad, 252 balls loaded
+   announce  20:05:26 0 match file(s) loaded
+standings success asset_triggered 20:05:26
+   checks.no_duplicate_balls success
+   checks.every_match_has_balls success
+   leaders success
+   season_over success
+   crown_champion skipped
+   next_match success
+   done success
+   checks.no_duplicate_balls  20:05:28 0 duplicate balls
+   leaders  20:05:30 2 playoff matches, 501 balls
+   leaders  20:05:30 runs: V Suryavanshi 97
+   leaders  20:05:30 runs: RM Patidar 93
+   leaders  20:05:30 runs: R Tewatia 68
+   leaders  20:05:30 wickets: JC Archer 3
+   leaders  20:05:30 wickets: JA Duffy 3
+   leaders  20:05:30 wickets: PP Hinge 3
+   next_match  20:05:32 season continues, latest: ('Eliminator', 'Rajasthan Royals')
+STANDINGS_RUN asset_triggered__2026-12-10T20:05:26.082204+00:00_1nHpxm2J
+sensor state before files: ['deferred']
+files in 01:37:15
+run2_q2 success 01:37:45
+   load_match 0 20:07:40 2026-05-29 Qualifier 2: Rajasthan Royals vs Gujarat Titans, 241 balls loaded
+   announce  20:07:42 1 match file(s) loaded: ['1535464']
+standings success asset_triggered 20:07:43
+   checks.no_duplicate_balls success
+   checks.every_match_has_balls success
+   leaders success
+   season_over success
+   crown_champion skipped
+   next_match success
+   done success
+   checks.no_duplicate_balls  20:07:44 0 duplicate balls
+   leaders  20:07:44 3 playoff matches, 742 balls
+   leaders  20:07:44 runs: V Suryavanshi 193
+   leaders  20:07:44 runs: Shubman Gill 106
+   leaders  20:07:44 runs: RM Patidar 93
+   leaders  20:07:44 wickets: JO Holder 4
+   leaders  20:07:44 wickets: JC Archer 4
+   leaders  20:07:44 wickets: K Rabada 4
+   next_match  20:07:47 season continues, latest: ('Qualifier 2', 'Gujarat Titans')
+STANDINGS_RUN asset_triggered__2026-12-10T20:07:42.240680+00:00_hH3ITz5n
+sensor state before files: ['deferred']
+files in 01:38:34
+run3_final success 01:39:04
+   load_match 0 20:09:01 2026-05-31 Final: Gujarat Titans vs Royal Challengers Bengaluru, 233 balls loaded
+   announce  20:09:02 1 match file(s) loaded: ['1535465']
+standings success asset_triggered 20:09:03
+   checks.no_duplicate_balls success
+   checks.every_match_has_balls success
+   leaders success
+   season_over success
+   crown_champion success
+   next_match skipped
+   done success
+   checks.no_duplicate_balls  20:09:04 0 duplicate balls
+   leaders  20:09:05 4 playoff matches, 975 balls
+   leaders  20:09:05 runs: V Suryavanshi 193
+   leaders  20:09:05 runs: V Kohli 118
+   leaders  20:09:05 runs: Shubman Gill 116
+   leaders  20:09:05 wickets: K Rabada 5
+   leaders  20:09:05 wickets: Rasikh Salam 5
+   leaders  20:09:05 wickets: JC Archer 4
+   crown_champion  20:09:08 Champions: Royal Challengers Bengaluru
+STANDINGS_RUN asset_triggered__2026-12-10T20:09:02.844189+00:00_HL9rsukX
+sensor state before files: ['deferred']
+files in 01:39:54
+run4_final_again success 01:40:24
+   load_match 0 20:10:19 2026-05-31 Final: Gujarat Titans vs Royal Challengers Bengaluru, 233 balls loaded
+   announce  20:10:21 1 match file(s) loaded: ['1535465']
+standings success asset_triggered 20:10:22
+   checks.no_duplicate_balls success
+   checks.every_match_has_balls success
+   leaders success
+   season_over success
+   crown_champion success
+   next_match skipped
+   done success
+   checks.no_duplicate_balls  20:10:22 0 duplicate balls
+   leaders  20:10:24 4 playoff matches, 975 balls
+   leaders  20:10:24 runs: V Suryavanshi 193
+   leaders  20:10:24 runs: V Kohli 118
+   leaders  20:10:24 runs: Shubman Gill 116
+   leaders  20:10:24 wickets: K Rabada 5
+   leaders  20:10:24 wickets: Rasikh Salam 5
+   leaders  20:10:24 wickets: JC Archer 4
+   crown_champion  20:10:25 Champions: Royal Challengers Bengaluru
+STANDINGS_RUN asset_triggered__2026-12-10T20:10:21.205321+00:00_rv3oV0OA

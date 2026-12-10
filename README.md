@@ -53,6 +53,7 @@ Numbers in the videos come from these runs ("in our test"), on a small cloud mac
 | 18 | Assets: run a dag when its data is ready | `ep18-assets` |
 | 19 | Debugging with dag.test() and unit tests | `ep19-dag-test-unit-tests` |
 | 20 | Best practices that keep Airflow fast | `ep20-best-practices` |
+| 21 | Project: IPL Platform v2 (replay the 2026 playoffs) | `ep21-project-ipl-platform-v2` |
 | 14 | Branching and trigger rules | `ep14-branching-trigger-rules` |
 
 ## Notes
