@@ -42,6 +42,11 @@ Numbers in the videos come from these runs ("in our test"), on a small cloud mac
 | 10 | Put it on your resume + interview questions | (no code) |
 | 11 | Errors Clinic: 15 real errors | `ep11-errors-clinic` |
 
+## Videos (Phase 2: write dags like a pro)
+| # | Video | Branch |
+|---|---|---|
+| 12 | Operators, providers and hooks (295,732 IPL balls into Postgres) | `ep12-operators-providers-hooks` |
+
 ## Notes
 - Airflow runs here through the **official Docker Compose file** from the Airflow docs. The docs say it is for learning and exploration, not for production.
 - Public sample data used later in the series (IPL ball-by-ball data) comes from [Cricsheet](https://cricsheet.org). Check their terms and credit them if you reuse the data.

@@ -1,0 +1,21 @@
+Real runs on Airflow 3.4.0 (official docker compose), 2026-12-10, IST.
+
+airflow providers list: 30 providers in the official image.
+
+ipl_deliveries run manual__2026-12-10T16:45:40 (success)
+  count_files   BashOperator             0.12 s   XCom: 1243
+  create_table  SQLExecuteQueryOperator  0.34 s
+  load_balls    @task + PostgresHook     4.27 s   loaded 295732 balls with COPY
+  top_scorers   SQLExecuteQueryOperator  0.46 s   XCom:
+      V Kohli 9346, RG Sharma 7331, S Dhawan 6769, DA Warner 6567, KL Rahul 5828
+
+ipl_deliveries_slow run manual__2026-12-10T16:46:12 (success), same 295732 balls
+  row_by_row   (one INSERT per ball)    14.58 s
+  insert_rows  (hook.insert_rows)        6.54 s
+The database runs on the same machine, so each INSERT's round trip is very short here.
+
+Errors:
+  PostgresOperator import  -> ModuleNotFoundError: No module named 'airflow.providers.postgres.operators'
+  airflow.operators.bash   -> works, with a deprecation warning: use airflow.providers.standard.operators.bash
+  cur.copy_expert          -> AttributeError: 'Cursor' object has no attribute 'copy_expert'  (psycopg 3.3.6)
+  import another dag file  -> AirflowDagDuplicatedIdException: Ignoring DAG ipl_deliveries ... also found in ipl_deliveries.py
