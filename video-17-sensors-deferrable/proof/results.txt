@@ -1,0 +1,30 @@
+Real runs on Airflow 3.4.0, 10 Dec 2026 (India time)
+
+ipl_wait_for_match, run no_connection:
+  AirflowNotFoundException: The conn_id `fs_default` isn't defined
+Fix:
+  airflow connections add fs_default --conn-type fs --conn-extra '{"path": "/"}'
+
+ipl_wait_for_match, run file_arrives (file final.json = the 2026 final, Cricsheet match 1535465):
+  23:31:47 ... 23:32:37  Poking for file /opt/airflow/data/ipl/incoming/final.json  (every 10 s)
+  23:32:36  we copied the file in
+  23:32:37  Found File ... / Success criteria met. Exiting.
+  read_match: 2026-05-31: Gujarat Titans vs Royal Challengers Bengaluru, 233 balls, winner Royal Challengers Bengaluru
+
+ipl_wait_many_poke (20 FileSensors, default poke mode):
+  TOTAL RUNNING 16, TOTAL SCHEDULED 4 (16 worker slots in our setup)
+  ipl_season_report started meanwhile: hello and top_scorers queued at 23:33:50, started at 23:36:22
+  (only after we added the files and the sensors finished)
+
+ipl_wait_many_deferrable (same 20 sensors, deferrable=True):
+  TOTAL DEFERRED 20
+  ipl_season_report started meanwhile: success in 4.72 s
+  one sensor's log: Poking for file ... / Pausing task as DEFERRED. / trigger ... starting /
+                    Found File ... / Trigger fired event / ... completed successfully
+  files added: run success 10 s later
+
+ipl_wait_timeout (file never comes):
+  hard_fail (timeout=30): AirflowSensorTimeout: Sensor has timed out; run duration of 30.07... seconds exceeds the specified timeout of 30.0.
+  soft_fail (timeout=30, soft_fail=True): Skipping task. -> skipped
+
+Defaults in this image: poke_interval 60, mode poke, timeout = [sensors] default_timeout = 604800 s (7 days)
