@@ -1,0 +1,50 @@
+Real runs on Airflow 3.4.0, 10 Dec 2026 (India time)
+
+Run all_seasons (ipl_season_stats, from_year 2008): success in 36.6 s
+- summarize [19]: one copy per season, named by map_index_template
+- 16 copies started within 5 seconds, the last 3 (2024, 2025, 2026) when a slot was free
+  (max_active_tasks_per_dag = 16 in our setup)
+
+champions log:
+ 2007/08  Rajasthan Royals             top scorer SE Marsh 616
+    2009  Deccan Chargers              top scorer ML Hayden 572
+ 2009/10  Chennai Super Kings          top scorer SR Tendulkar 618
+    2011  Chennai Super Kings          top scorer CH Gayle 608
+    2012  Kolkata Knight Riders        top scorer CH Gayle 733
+    2013  Mumbai Indians               top scorer MEK Hussey 733
+    2014  Kolkata Knight Riders        top scorer RV Uthappa 660
+    2015  Mumbai Indians               top scorer DA Warner 562
+    2016  Sunrisers Hyderabad          top scorer V Kohli 973
+    2017  Mumbai Indians               top scorer DA Warner 641
+    2018  Chennai Super Kings          top scorer KS Williamson 735
+    2019  Mumbai Indians               top scorer DA Warner 692
+ 2020/21  Mumbai Indians               top scorer KL Rahul 670
+    2021  Chennai Super Kings          top scorer RD Gaikwad 635
+    2022  Gujarat Titans               top scorer JC Buttler 863
+    2023  Chennai Super Kings          top scorer Shubman Gill 890
+    2024  Kolkata Knight Riders        top scorer V Kohli 741
+    2025  Royal Challengers Bengaluru  top scorer B Sai Sudharsan 759
+    2026  Royal Challengers Bengaluru  top scorer V Suryavanshi 776
+5 titles: Chennai Super Kings
+5 titles: Mumbai Indians
+3 titles: Kolkata Knight Riders
+2 titles: Royal Challengers Bengaluru
+1 titles: Rajasthan Royals
+1 titles: Deccan Chargers
+1 titles: Sunrisers Hyderabad
+1 titles: Gujarat Titans
+Every top scorer matches the official Orange Cap for that season.
+
+Run empty_list (from_year 2030): list_seasons returned [], summarize skipped, champions skipped, run success.
+
+ipl_map_cross, run cross: show [4]
+  0 season 2025, top 1
+  1 season 2025, top 3
+  2 season 2026, top 1
+  3 season 2026, top 3
+
+mistakes/ipl_map_mistake.py:
+ValueError: expand() got an unexpected type 'int' for keyword argument 'top_n'
+
+airflow config get-value core max_map_length -> 1024
+airflow config get-value core max_active_tasks_per_dag -> 16
