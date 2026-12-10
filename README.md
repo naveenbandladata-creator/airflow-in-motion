@@ -39,7 +39,8 @@ Numbers in the videos come from these runs ("in our test"), on a small cloud mac
 | 7 | IPL pipeline, part 2: load into Postgres and check | `ep07-ipl-part2` |
 | 8 | Retries, Clear and backfill | `ep08-retries-backfills` |
 | 9 | Alerts, data checks and tests | `ep09-alerts-checks-tests` |
-| 10-11 | Resume project and interview questions, errors clinic | coming |
+| 10 | Put it on your resume + interview questions | (no code) |
+| 11 | Errors Clinic: 15 real errors | `ep11-errors-clinic` |
 
 ## Notes
 - Airflow runs here through the **official Docker Compose file** from the Airflow docs. The docs say it is for learning and exploration, not for production.
