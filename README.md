@@ -54,6 +54,7 @@ Numbers in the videos come from these runs ("in our test"), on a small cloud mac
 | 19 | Debugging with dag.test() and unit tests | `ep19-dag-test-unit-tests` |
 | 20 | Best practices that keep Airflow fast | `ep20-best-practices` |
 | 21 | Project: IPL Platform v2 (replay the 2026 playoffs) | `ep21-project-ipl-platform-v2` |
+| 22 | Errors Clinic 2: 15 real Phase 2 errors | `ep22-errors-clinic-2` |
 | 14 | Branching and trigger rules | `ep14-branching-trigger-rules` |
 
 ## Notes
