@@ -1,0 +1,20 @@
+Real runs on Airflow 3.4.0, 10 Dec 2026 (India time)
+
+ipl_season_wrap appeared PAUSED (new dags start paused in this setup). We unpaused it.
+
+Run wrap_2025 (season 2025): success in 15.4 s
+  checks.matches_loaded      74 matches in 2025
+  checks.balls_loaded        17285 balls in 2025
+  checks.no_missing_batter   0 balls without a batter
+  awards.orange_cap          Orange Cap 2025: B Sai Sudharsan 759 runs   (official: 759)
+  awards.purple_cap          Purple Cap 2025: M Prasidh Krishna 25 wickets (official: 25)
+  run_season_report          Triggering Dag Run. / Dag Run triggered successfully. /
+                             Waiting for dag run to complete execution in allowed state. /
+                             DagRun finished with allowed state.
+  ipl_season_report run: run type operator_triggered, conf {"season": "2025", "top_n": 3}
+    1. B Sai Sudharsan 759   2. SA Yadav 717   3. V Kohli 657
+
+Run wrap_report_paused (season 2024) with ipl_season_report PAUSED:
+  the report run stayed Queued; run_season_report stayed running
+  log: "Waiting for dag run to complete execution in allowed state." every 10 s, 23:13:59 to 23:18:40
+  unpaused ipl_season_report at 23:18:42; report ran 23:18:42-23:18:47; parent success at 23:18:50

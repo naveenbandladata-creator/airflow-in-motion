@@ -48,6 +48,7 @@ Numbers in the videos come from these runs ("in our test"), on a small cloud mac
 | 12 | Operators, providers and hooks (295,732 IPL balls into Postgres) | `ep12-operators-providers-hooks` |
 | 13 | Templating, params and variables | `ep13-templating-params-variables` |
 | 15 | Dynamic task mapping (one task, 19 IPL seasons) | `ep15-dynamic-task-mapping` |
+| 16 | Task groups, and one dag starting another | `ep16-task-groups-dag-to-dag` |
 | 14 | Branching and trigger rules | `ep14-branching-trigger-rules` |
 
 ## Notes
