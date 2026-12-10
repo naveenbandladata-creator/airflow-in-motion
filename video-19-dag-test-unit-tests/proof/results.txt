@@ -1,0 +1,19 @@
+Real runs on Airflow 3.4.0, 11 Dec 2026 (India time), dag ipl_top_bowlers, season 2025
+
+Bug 1 (mistakes/ipl_top_bowlers_wrong_column.py): SQL column d.wicket_type
+  docker compose exec airflow-scheduler python dags/ipl_top_bowlers.py   (runs dag.test())
+  psycopg.errors.UndefinedColumn: column d.wicket_type does not exist
+  wall clock: 34.3 s and 31.2 s. The log shows why: it fills the DagBag from the whole dags folder
+  (including our two mistake files), bulk-writes 35 dags to the database, then runs the task (proof/dag_test_bug1_log.txt)
+  The same failing run started through the scheduler (REST API trigger): failed after 6.3 s.
+
+Bug 2 (mistakes/bowling_counts_run_outs.py): run outs counted for the bowler. The run succeeds, no error:
+  1. M Prasidh Krishna 26 wickets   2. Noor Ahmad 24 wickets   3. TA Boult 23 wickets
+  Official IPL 2025: Prasidh Krishna 25, Noor Ahmad 24, Josh Hazlewood 22, Trent Boult 22
+
+Unit test (no Airflow, no database): python -m pytest tests -q
+  before the fix: 1 failed, 2 passed in 0.02s   (assert 2 == 1)
+  after the fix:  3 passed in 0.01s
+
+After the fix, run through the scheduler in 3.5 s:
+  1. M Prasidh Krishna 25 wickets   2. Noor Ahmad 24 wickets   3. JR Hazlewood 22 wickets
