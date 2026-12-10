@@ -52,6 +52,7 @@ Numbers in the videos come from these runs ("in our test"), on a small cloud mac
 | 17 | Sensors and deferrable tasks | `ep17-sensors-deferrable` |
 | 18 | Assets: run a dag when its data is ready | `ep18-assets` |
 | 19 | Debugging with dag.test() and unit tests | `ep19-dag-test-unit-tests` |
+| 20 | Best practices that keep Airflow fast | `ep20-best-practices` |
 | 14 | Branching and trigger rules | `ep14-branching-trigger-rules` |
 
 ## Notes

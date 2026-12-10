@@ -1,0 +1,21 @@
+Real measurements on Airflow 3.4.0, 11 Dec 2026 (India time)
+
+How often Airflow reads a dag file
+  airflow config get-value dag_processor min_file_process_interval  ->  30
+  last_parsed_time of ipl_seasons_top_level: 01:17:53, 01:18:25, 01:18:59, 01:19:33  (about every 33 s)
+
+Top-level code (airflow dags report, run three times)
+  mistakes/ipl_seasons_top_level.py   2.67 s   2.69 s   1.68 s   (pandas + a Postgres query at the top)
+  dags/ipl_seasons_in_task.py         0.0014 s 0.0054 s 0.0132 s
+
+Pool
+  airflow pools set ipl_db 2 "Postgres: at most 2 heavy queries at once"  ->  Pool ipl_db created
+  ipl_pool_demo, 19 copies of heavy_query in pool ipl_db:
+    15 s: 2 running, 17 scheduled;  30 s: 2 success, 2 running, 15 scheduled; ... always 2 running
+    whole run 3 min 8 s
+
+execution_timeout
+  ipl_timeout_demo.stuck_download (execution_timeout 20 s, sleeps 600 s)
+    01:20:08 waiting for a server that never answers ...
+    01:20:28 AirflowTaskTimeout: Timeout, PID: 413
+  default_task_execution_timeout in this setup: empty (no limit)
