@@ -1,6 +1,7 @@
 # Episode 12 (Phase 2, Ep 1): Operators, providers and hooks
 
 Load every IPL ball (Cricsheet ball-by-ball data, 295,732 balls) into Postgres, using all three building blocks.
+Super overs (175 balls) are kept and marked in a `super_over` column; the run totals leave them out, like official batting records.
 Needs the Phase 1 setup: the match files in `data/ipl/matches` (Episode 6) and the `ipl_postgres` connection (Episode 7).
 
 | Word | What it is | In our dag |

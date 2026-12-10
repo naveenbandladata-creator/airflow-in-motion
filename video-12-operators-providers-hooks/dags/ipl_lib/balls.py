@@ -4,11 +4,11 @@ from pathlib import Path
 
 MATCHES = Path("/opt/airflow/data/ipl/matches")
 COLUMNS = ["match_id", "innings", "over_no", "ball_no", "batting_team", "batter", "bowler",
-           "runs_batter", "runs_extras", "runs_total", "wicket_kind", "player_out"]
+           "runs_batter", "runs_extras", "runs_total", "wicket_kind", "player_out", "super_over"]
 
 
 def read_balls(folder=MATCHES):
-    """Yield one row per ball, from every match file."""
+    """Yield one row per ball, from every match file. Super overs are kept, and marked (official batting records leave them out)."""
     for f in sorted(Path(folder).glob("*.json")):
         m = json.loads(f.read_text())
         for i, inn in enumerate(m.get("innings", []), start=1):
@@ -17,4 +17,4 @@ def read_balls(folder=MATCHES):
                     w = (d.get("wickets") or [{}])[0]
                     yield [f.stem, i, ov["over"], b, inn["team"], d["batter"], d["bowler"],
                            d["runs"]["batter"], d["runs"]["extras"], d["runs"]["total"],
-                           w.get("kind"), w.get("player_out")]
+                           w.get("kind"), w.get("player_out"), bool(inn.get("super_over", False))]

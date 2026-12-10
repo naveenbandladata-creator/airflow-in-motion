@@ -29,7 +29,7 @@ def ipl_deliveries():
                 match_id TEXT, innings INT, over_no INT, ball_no INT,
                 batting_team TEXT, batter TEXT, bowler TEXT,
                 runs_batter INT, runs_extras INT, runs_total INT,
-                wicket_kind TEXT, player_out TEXT,
+                wicket_kind TEXT, player_out TEXT, super_over BOOLEAN,
                 PRIMARY KEY (match_id, innings, over_no, ball_no)
             );
         """,
@@ -57,7 +57,8 @@ def ipl_deliveries():
         conn_id="ipl_postgres",
         sql="""
             SELECT batter, SUM(runs_batter) AS runs
-            FROM deliveries GROUP BY batter ORDER BY runs DESC LIMIT 5;
+            FROM deliveries WHERE NOT super_over
+            GROUP BY batter ORDER BY runs DESC LIMIT 5;
         """,
     )
 

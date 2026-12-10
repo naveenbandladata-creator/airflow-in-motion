@@ -1,0 +1,5 @@
+Real test on Airflow 3.4.0, 2026-12-10 (dag ipl_ds_test, bash_command uses {{ ds }}):
+  Trigger form in the UI       -> logical_date 2026-12-10T17:02:28Z -> success
+  airflow dags trigger (CLI)   -> logical_date None                 -> failed: UndefinedError: 'ds' is undefined
+  REST API, logical_date null  -> logical_date None                 -> failed: UndefinedError: 'ds' is undefined
+Works for every run: {{ dag_run.run_after | ds }}

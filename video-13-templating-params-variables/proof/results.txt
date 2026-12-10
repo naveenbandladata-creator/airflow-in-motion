@@ -1,0 +1,18 @@
+Real runs on Airflow 3.4.0, 2026-12-10, IST.
+
+hello (season 2025, top_n 3), Rendered Templates:
+  echo 'season=2025 top_n=3 run_id=manual__2026-12-10T16:56:24.238645+00:00 started=2026-12-10'
+
+report, season 2025 (top 3):  B Sai Sudharsan 759, SA Yadav 717, V Kohli 657
+report, season 2020/21 with the variable set (before the super-over fix):
+  Orange Cap race: season 2020/21 / 1. KL Rahul 676 / 2. S Dhawan 618 / 3. DA Warner 548
+after leaving super overs out (official records do):  KL Rahul 670, S Dhawan 618, DA Warner 548
+  KL Rahul 2020/21: 670 in normal play + 6 in a super over. The data has 34 super-over innings, 175 balls.
+
+Inside the function, not rendered:  not rendered inside a function: {{ params.season }}
+
+Season "2008" through the REST API -> 400:
+  Invalid input for param season: '2008' is not one of ['2026', '2025', '2024', '2023', '2022', '2021', '2020/21', '2019', '2018', '2017', '2016', '2015', '2014', '2013', '2012', '2011', '2009/10', '2009', '2007/08']
+Cricsheet season labels: 2008 = "2007/08", 2010 = "2009/10", 2020 = "2020/21".
+
+airflow variables set ipl_report_title "Orange Cap race"  ->  Variable ipl_report_title created
