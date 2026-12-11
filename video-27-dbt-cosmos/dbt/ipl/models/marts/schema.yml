@@ -1,0 +1,10 @@
+version: 2
+models:
+  - name: batting_by_season
+    columns:
+      - name: batter
+        data_tests: [not_null]
+  - name: orange_cap
+    columns:
+      - name: season
+        data_tests: [unique, not_null]

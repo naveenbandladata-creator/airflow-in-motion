@@ -1,0 +1,10 @@
+version: 2
+sources:
+  - name: ipl
+    schema: public
+    tables:
+      - name: matches
+        columns:
+          - name: match_id
+            data_tests: [unique, not_null]
+      - name: deliveries
