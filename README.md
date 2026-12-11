@@ -65,6 +65,8 @@ Numbers in the videos come from these runs ("in our test"), on a small cloud mac
 | 25 | Data quality checks before anyone sees the numbers | `ep25-data-quality` |
 | 26 | Python isolation: virtualenv, external_python, docker | `ep26-python-isolation` |
 | 27 | dbt with Cosmos: every model becomes a task | `ep27-dbt-cosmos` |
+| 28 | Files to the warehouse through S3 storage | `ep28-files-to-warehouse` |
+| 29 | Spark from Airflow (DockerOperator) | `ep29-spark-from-airflow` |
 
 ## Notes
 - Airflow runs here through the **official Docker Compose file** from the Airflow docs. The docs say it is for learning and exploration, not for production.
