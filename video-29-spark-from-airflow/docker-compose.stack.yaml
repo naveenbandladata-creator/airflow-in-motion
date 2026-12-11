@@ -1,0 +1,38 @@
+# Phase 3: the rest of the data stack, next to Airflow (local learning setup, not production)
+x-vault-secrets: &vault-secrets
+  AIRFLOW__SECRETS__BACKEND: airflow.providers.hashicorp.secrets.vault.VaultBackend
+  # dev token only. In production, use AppRole or Kubernetes auth instead of a token in an env var
+  AIRFLOW__SECRETS__BACKEND_KWARGS: '{"url": "http://vault:8200", "token": "dev-only-root-token", "mount_point": "airflow", "connections_path": "connections", "variables_path": "variables"}'
+  # this folder, as the Docker host sees it. The dag processor needs it too, because it reads the dag file
+  HOST_PROJECT_DIR: ${PWD}
+services:
+  vault:
+    image: hashicorp/vault:1.20
+    environment:
+      VAULT_DEV_ROOT_TOKEN_ID: dev-only-root-token     # dev mode: in memory, unsealed, NOT for production
+      VAULT_DEV_LISTEN_ADDRESS: 0.0.0.0:8200
+    cap_add: [IPC_LOCK]
+    ports: ["8200:8200"]
+  s3:
+    image: chrislusf/seaweedfs:latest                 # S3-compatible storage (MinIO stopped publishing images in Oct 2025)
+    command: server -dir=/data -s3 -s3.port=8333 -s3.config=/etc/seaweedfs/s3.json
+    volumes:
+      - ./stack/s3.json:/etc/seaweedfs/s3.json:ro
+      - s3-data:/data
+    ports: ["8333:8333"]
+  airflow-apiserver:
+    environment: *vault-secrets
+  airflow-scheduler:
+    environment: *vault-secrets
+  airflow-dag-processor:
+    environment: *vault-secrets
+  airflow-triggerer:
+    environment: *vault-secrets
+  airflow-worker:
+    environment: *vault-secrets
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock     # lets DockerOperator start containers (Spark, isolated Python)
+    group_add:
+      - "${DOCKER_GID:-996}"                            # the docker socket's group (stat -c %g /var/run/docker.sock)
+volumes:
+  s3-data:
