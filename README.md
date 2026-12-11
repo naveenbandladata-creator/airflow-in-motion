@@ -69,6 +69,8 @@ Numbers in the videos come from these runs ("in our test"), on a small cloud mac
 | 29 | Spark from Airflow (DockerOperator) | `ep29-spark-from-airflow` |
 | 30 | The REST API: trigger, wait, read | `ep30-rest-api` |
 | 31 | Your own operator and a human approval step | `ep31-operators-approval` |
+| 32 | Project: IPL Platform v3 | `ep32-ipl-platform-v3` |
+| 33 | Errors Clinic 3: 15 real Phase 3 errors | `ep33-errors-clinic-3` |
 
 ## Notes
 - Airflow runs here through the **official Docker Compose file** from the Airflow docs. The docs say it is for learning and exploration, not for production.
