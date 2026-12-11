@@ -47,6 +47,7 @@ Numbers in the videos come from these runs ("in our test"), on a small cloud mac
 |---|---|---|
 | 12 | Operators, providers and hooks (295,732 IPL balls into Postgres) | `ep12-operators-providers-hooks` |
 | 13 | Templating, params and variables | `ep13-templating-params-variables` |
+| 14 | Branching and trigger rules | `ep14-branching-trigger-rules` |
 | 15 | Dynamic task mapping (one task, 19 IPL seasons) | `ep15-dynamic-task-mapping` |
 | 16 | Task groups, and one dag starting another | `ep16-task-groups-dag-to-dag` |
 | 17 | Sensors and deferrable tasks | `ep17-sensors-deferrable` |
@@ -55,7 +56,13 @@ Numbers in the videos come from these runs ("in our test"), on a small cloud mac
 | 20 | Best practices that keep Airflow fast | `ep20-best-practices` |
 | 21 | Project: IPL Platform v2 (replay the 2026 playoffs) | `ep21-project-ipl-platform-v2` |
 | 22 | Errors Clinic 2: 15 real Phase 2 errors | `ep22-errors-clinic-2` |
-| 14 | Branching and trigger rules | `ep14-branching-trigger-rules` |
+
+## Videos (Phase 3: Airflow in the real data stack)
+| # | Video | Branch |
+|---|---|---|
+| 23 | Secrets done properly: masking, Fernet and Vault | `ep23-secrets-vault` |
+| 24 | Airflow for teams: roles and per-dag access | `ep24-teams-rbac` |
+| 25 | Data quality checks before anyone sees the numbers | `ep25-data-quality` |
 
 ## Notes
 - Airflow runs here through the **official Docker Compose file** from the Airflow docs. The docs say it is for learning and exploration, not for production.
