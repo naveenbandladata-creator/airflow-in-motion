@@ -63,6 +63,8 @@ Numbers in the videos come from these runs ("in our test"), on a small cloud mac
 | 23 | Secrets done properly: masking, Fernet and Vault | `ep23-secrets-vault` |
 | 24 | Airflow for teams: roles and per-dag access | `ep24-teams-rbac` |
 | 25 | Data quality checks before anyone sees the numbers | `ep25-data-quality` |
+| 26 | Python isolation: virtualenv, external_python, docker | `ep26-python-isolation` |
+| 27 | dbt with Cosmos: every model becomes a task | `ep27-dbt-cosmos` |
 
 ## Notes
 - Airflow runs here through the **official Docker Compose file** from the Airflow docs. The docs say it is for learning and exploration, not for production.

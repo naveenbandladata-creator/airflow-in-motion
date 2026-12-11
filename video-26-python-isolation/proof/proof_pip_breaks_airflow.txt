@@ -1,0 +1,10 @@
+$ docker run --rm --entrypoint bash apache/airflow:3.4.0 -c 'pip install "sqlalchemy<2"; airflow version'
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+alembic 1.20.1 requires SQLAlchemy>=2.0, but you have sqlalchemy 1.4.54 which is incompatible.
+flask-sqlalchemy 3.1.1 requires sqlalchemy>=2.0.16, but you have sqlalchemy 1.4.54 which is incompatible.
+sqlalchemy-utils 0.43.0 requires SQLAlchemy>=2.0, but you have sqlalchemy 1.4.54 which is incompatible.
+apache-airflow-core 3.4.0 requires sqlalchemy[asyncio]!=2.1.0,>=2.0.50, but you have sqlalchemy 1.4.54 which is incompatible.
+  File "/home/airflow/.local/lib/python3.13/site-packages/airflow/models/connection.py", line 31, in <module>
+    from sqlalchemy.orm import Mapped, mapped_column, reconstructor
+ImportError: cannot import name 'mapped_column' from 'sqlalchemy.orm'
+(apache/airflow:3.4.0: 442 packages, pip list --format=freeze)
