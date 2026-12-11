@@ -67,6 +67,8 @@ Numbers in the videos come from these runs ("in our test"), on a small cloud mac
 | 27 | dbt with Cosmos: every model becomes a task | `ep27-dbt-cosmos` |
 | 28 | Files to the warehouse through S3 storage | `ep28-files-to-warehouse` |
 | 29 | Spark from Airflow (DockerOperator) | `ep29-spark-from-airflow` |
+| 30 | The REST API: trigger, wait, read | `ep30-rest-api` |
+| 31 | Your own operator and a human approval step | `ep31-operators-approval` |
 
 ## Notes
 - Airflow runs here through the **official Docker Compose file** from the Airflow docs. The docs say it is for learning and exploration, not for production.
