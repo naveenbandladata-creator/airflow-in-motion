@@ -17,4 +17,17 @@ jobs:
           pip install "apache-airflow==3.4.0" apache-airflow-providers-postgres pytest \
             --constraint https://raw.githubusercontent.com/apache/airflow/constraints-3.4.0/constraints-3.12.txt
       - name: Run the dag tests
-        run: pytest video-09-alerts-checks-tests/tests -v
+        run: pytest video-09-alerts-checks-tests/tests team-project/tests -v
+
+  deploy:
+    needs: test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Package the team dags
+        run: tar czf team-dags.tar.gz -C team-project dags
+      - uses: actions/upload-artifact@v4
+        with:
+          name: team-dags
+          path: team-dags.tar.gz
