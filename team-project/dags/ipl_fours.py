@@ -1,6 +1,6 @@
 """IPL fours per season. Team project for Git & GitHub in Motion, Phase 4."""
 import pendulum
-from airflow.sdk import dag, taks
+from airflow.sdk import dag, task
 
 CONN = "ipl_postgres"
 
