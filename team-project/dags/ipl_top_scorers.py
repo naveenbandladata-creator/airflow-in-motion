@@ -18,7 +18,8 @@ def ipl_top_scorers():
         from airflow.providers.postgres.hooks.postgres import PostgresHook
         return PostgresHook(postgres_conn_id=CONN).get_records("""
             SELECT season, batter, SUM(runs_batter) AS runs
-            FROM balls GROUP BY season, batter
+            FROM balls WHERE batter IS NOT NULL
+            GROUP BY season, batter
             ORDER BY season, runs DESC""")
 
     top_scorers()
