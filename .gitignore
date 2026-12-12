@@ -1,6 +1,3 @@
+# data files stay out of Git
+team-project/*.csv
 .env
-logs/
-plugins/
-config/
-__pycache__/
-*.pyc
