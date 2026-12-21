@@ -1,0 +1,4 @@
+$ python sales_report.py
+downloaded 5 rows
+kept 4 of 5 rows
+REPORT: total sales = 725
