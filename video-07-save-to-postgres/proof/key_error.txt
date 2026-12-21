@@ -1,0 +1,2 @@
+ERROR:  could not create unique index "batting_pkey"
+DETAIL:  Key (match_date, batter)=(2026-05-31, V Kohli) is duplicated.

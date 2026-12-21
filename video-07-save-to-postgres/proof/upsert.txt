@@ -1,0 +1,13 @@
+('manual__2026-12-19T19:02:49.391894+00:00', 'success', 8) rows=17
+('manual__2026-12-19T19:02:58.599447+00:00', 'success', 8) rows=17
+('manual__2026-12-19T19:03:07.461380+00:00', 'failed', 12) rows=17
+('manual__2026-12-19T19:03:40.581379+00:00', 'failed', 13) rows=17
+('manual__2026-12-19T19:04:13.810679+00:00', 'failed', 12) rows=17
+('manual__2026-12-19T19:04:46.787131+00:00', 'success', 8) rows=17
+      batter       | runs | copies 
+-------------------+------+--------
+ V Kohli           |   75 |      1
+ Washington Sundar |   50 |      1
+ VR Iyer           |   32 |      1
+(3 rows)
+
