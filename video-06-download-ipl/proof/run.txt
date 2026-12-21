@@ -1,0 +1,6 @@
+download_matches | downloaded 5214168 bytes to /tmp/ipl_json.zip
+count_runs | matches in the file: 1243
+count_runs | latest match: 2026-05-31 Gujarat Titans vs Royal Challengers Bengaluru
+update_report | REPORT: V Kohli 75
+update_report | REPORT: Washington Sundar 50
+update_report | REPORT: VR Iyer 32

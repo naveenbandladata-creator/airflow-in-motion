@@ -1,0 +1,4 @@
+{"timestamp":"2026-12-19T18:55:45.000139Z","level":"info","event":"DOWNLOADING at 00:25:44","logger":"dag_processor.stdout"}
+{"timestamp":"2026-12-19T18:56:18.169657Z","level":"info","event":"DOWNLOADING at 00:26:18","logger":"dag_processor.stdout"}
+{"timestamp":"2026-12-19T18:56:49.688594Z","level":"info","event":"DOWNLOADING at 00:26:49","logger":"dag_processor.stdout"}
+{"timestamp":"2026-12-19T18:57:21.628435Z","level":"info","event":"DOWNLOADING at 00:27:21","logger":"dag_processor.stdout"}
