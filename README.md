@@ -1,78 +1,48 @@
 # Airflow in Motion
 
-Code, exercises and proof screenshots for the **Airflow in Motion** video series on the [Data In Motion](https://www.youtube.com/@DataInMotionYT) YouTube channel.
+Code and real outputs for the **Airflow in Motion** video series on the [Data In Motion](https://www.youtube.com/@DataInMotionYT) YouTube channel.
 
-The series takes you from "what is Airflow?" to a working, tested pipeline, then into the topics daily users run into: sensors, branching, dynamic task mapping, executors, warehouses and more. Version used: **Apache Airflow 3.4.0**.
+One story runs through the series: Priya automates a daily IPL cricket report with Apache Airflow 3, and every episode fixes one real problem. Nothing is faked: every run, number and error in the videos and in these folders comes from a real Airflow 3.4.1 lab.
 
 ## Who this is for
-- You know basic Python and basic SQL, and you can type commands in a terminal.
-- You do not need to know Airflow, Docker or Postgres. The first videos explain them.
+You know basic Python and SQL and can type commands in a terminal. You don't need to know Airflow, Docker or Postgres.
 
 ## How to follow along
-Every video has its own folder, and its own branch that keeps the exact state shown in that video:
+Every episode has its own folder and its own branch with the exact state shown in that episode:
 
 ```bash
 git clone https://github.com/naveenbandladata-creator/airflow-in-motion.git
 cd airflow-in-motion
-git checkout ep01-install     # the branch for video 1
+git checkout ep13-any-date     # the branch for episode 13
 ```
 
-Each `video-NN-*` folder has a `README.md` with the commands from the video, copy-paste ready, and what happened in our real runs. Depending on the video it also has:
-- `dags/` - the dags used in the video
-- `mistakes/` - broken versions we ran on purpose, to show the real error
-- `tests/` - small test dags (switch them off after use)
-- `proof/` - real output from our runs: logs, query results, screenshots
+Each `video-NN-*` folder has a `README.md` with the commands and what happened in our runs, plus:
+- `dags/` - the dag from the episode (copy it into your Airflow `dags/` folder)
+- `mistakes/` - the broken version we ran on purpose, to show the real error
+- `tests/` - tests from Ep 10 on
+- `proof/` - real output from our runs
 
-The dag tests run on GitHub Actions on every push (`.github/workflows/test-dags.yml`).
+Data: [Cricsheet](https://cricsheet.org) IPL match files, Open Data Commons Attribution License.
 
-Numbers in the videos come from these runs ("in our test"), on a small cloud machine, so your timings will differ.
+## Phase 1: from zero to a working pipeline (Ep 1-11)
+## Phase 2: write dags like a pro (Ep 12 onwards, in progress)
 
-## Videos (Phase 1: beginner)
-| # | Video | Branch |
+| # | Episode | Branch |
 |---|---|---|
-| 1 | Install Apache Airflow 3 (Docker) | `ep01-install` |
-| 2 | What is Airflow | `ep02-what-is-airflow` |
-| 3 | Your first dag, from an empty file | `ep03-first-dag` |
-| 4 | Tour of the Airflow UI | `ep04-ui-tour` |
-| 5 | Schedules | `ep05-schedules` |
-| 6 | IPL pipeline, part 1: download | `ep06-ipl-part1` |
-| 7 | IPL pipeline, part 2: load into Postgres and check | `ep07-ipl-part2` |
-| 8 | Retries, Clear and backfill | `ep08-retries-backfills` |
-| 9 | Alerts, data checks and tests | `ep09-alerts-checks-tests` |
-| 10 | Put it on your resume + interview questions | (no code) |
-| 11 | Errors Clinic: 15 real errors | `ep11-errors-clinic` |
+| 1 | [Install Apache Airflow 3 with Docker, Step by Step](https://youtu.be/vBHbk0Dxnd8) | `ep01-install` |
+| 2 | [What Is Apache Airflow? Explained with One Morning Routine](https://youtu.be/Rpd_1mflaWE) | `ep02-what-is-airflow` |
+| 3 | [Your First Airflow DAG: Turn a Python Script into a Dag](https://youtu.be/pIHyg9feT-U) | `ep03-first-dag` |
+| 4 | [Airflow UI Explained: Find Any Error in 4 Clicks](https://youtu.be/R93b3xSNGSA) | `ep04-airflow-screen` |
+| 5 | [Why Didn't My Airflow Dag Run at 6 AM? Time Zones and UTC](https://youtu.be/MpMeuJnd5gw) | `ep05-time-zones` |
+| 6 | [Download Real IPL Data with Airflow (and the Top-Level Code Trap)](https://youtu.be/6IW9hCT78UI) | `ep06-download-ipl` |
+| 7 | [Save Airflow Results to Postgres: Connections and Upsert](https://youtu.be/nJ11ifrkDGo) | `ep07-save-to-postgres` |
+| 8 | [Airflow Clear, Retries and Backfill: Re-Run Only What Failed](https://youtu.be/PFr9a5gQ91M) | `ep08-retries-clear-backfill` |
+| 9 | [All Green but Wrong: Catch Bad Data in Airflow (Checks + Email Alerts)](https://youtu.be/C9VYeKOFOK4) | `ep09-checks-and-alerts` |
+| 10 | [Test Airflow Dags Before They Break: dag.test() and pytest](https://youtu.be/A8ixT9ilxXA) | `ep10-test-dags` |
+| 11 | [Airflow Project for Beginners: Real IPL Pipeline + 8 Errors You Will Hit](https://youtu.be/l5MkdZGs2sQ) | `ep11-phase1-project` |
+| 12 | [Airflow Operators vs Hooks: Let the Dag Create the Table](https://youtu.be/wCMWAjQ1NQY) | `ep12-operators-hooks` |
+| 13 | [Airflow Templates and the Run Date: Process Any Date with {{ ds }}](https://youtu.be/K7MoVX_RvWU) | `ep13-any-date` |
+| 14 | [Airflow Branching and Trigger Rules: Handle Days With No Data](https://youtu.be/BPjzNJozoEs) | `ep14-rest-day-branch` |
 
-## Videos (Phase 2: write dags like a pro)
-| # | Video | Branch |
-|---|---|---|
-| 12 | Operators, providers and hooks (295,732 IPL balls into Postgres) | `ep12-operators-providers-hooks` |
-| 13 | Templating, params and variables | `ep13-templating-params-variables` |
-| 14 | Branching and trigger rules | `ep14-branching-trigger-rules` |
-| 15 | Dynamic task mapping (one task, 19 IPL seasons) | `ep15-dynamic-task-mapping` |
-| 16 | Task groups, and one dag starting another | `ep16-task-groups-dag-to-dag` |
-| 17 | Sensors and deferrable tasks | `ep17-sensors-deferrable` |
-| 18 | Assets: run a dag when its data is ready | `ep18-assets` |
-| 19 | Debugging with dag.test() and unit tests | `ep19-dag-test-unit-tests` |
-| 20 | Best practices that keep Airflow fast | `ep20-best-practices` |
-| 21 | Project: IPL Platform v2 (replay the 2026 playoffs) | `ep21-project-ipl-platform-v2` |
-| 22 | Errors Clinic 2: 15 real Phase 2 errors | `ep22-errors-clinic-2` |
-
-## Videos (Phase 3: Airflow in the real data stack)
-| # | Video | Branch |
-|---|---|---|
-| 23 | Secrets done properly: masking, Fernet and Vault | `ep23-secrets-vault` |
-| 24 | Airflow for teams: roles and per-dag access | `ep24-teams-rbac` |
-| 25 | Data quality checks before anyone sees the numbers | `ep25-data-quality` |
-| 26 | Python isolation: virtualenv, external_python, docker | `ep26-python-isolation` |
-| 27 | dbt with Cosmos: every model becomes a task | `ep27-dbt-cosmos` |
-| 28 | Files to the warehouse through S3 storage | `ep28-files-to-warehouse` |
-| 29 | Spark from Airflow (DockerOperator) | `ep29-spark-from-airflow` |
-| 30 | The REST API: trigger, wait, read | `ep30-rest-api` |
-| 31 | Your own operator and a human approval step | `ep31-operators-approval` |
-| 32 | Project: IPL Platform v3 | `ep32-ipl-platform-v3` |
-| 33 | Errors Clinic 3: 15 real Phase 3 errors | `ep33-errors-clinic-3` |
-
-## Notes
-- Airflow runs here through the **official Docker Compose file** from the Airflow docs. The docs say it is for learning and exploration, not for production.
-- Public sample data used later in the series (IPL ball-by-ball data) comes from [Cricsheet](https://cricsheet.org). Check their terms and credit them if you reuse the data.
-- Windows: the Airflow commands run inside Docker, so most steps are the same. Where a terminal command differs on Windows, the video folder says whether we tested it. We could not test Windows ourselves for Video 1.
+The `team-project` folder belongs to the Git & GitHub in Motion series.
+Branches `ep15-*` to `ep33-*` are from the first version of this series and will be replaced as new episodes come out.

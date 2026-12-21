@@ -1,1 +1,0 @@
->       return DagBag(dag_folder=str(DAGS), include_examples=False)

@@ -1,9 +1,0 @@
-{
-  "identities": [
-    {
-      "name": "ipl",
-      "credentials": [{"accessKey": "ipl-access-key", "secretKey": "ipl-secret-key-local-only"}],
-      "actions": ["Admin", "Read", "Write", "List", "Tagging"]
-    }
-  ]
-}
