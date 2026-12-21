@@ -1,0 +1,200 @@
+2026-12-20T09:13:39.984411Z [info     ] DAG bundles loaded: dags-folder, example_dags, apache-airflow-providers-common-sql-example-dags, apache-airflow-providers-standard-example-dags [airflow.dag_processing.bundles.manager.DagBundlesManager] loc=manager.py:344
+2026-12-20T09:13:40.002126Z [info     ] Filling up the DagBag from /opt/airflow/dags [airflow.dag_processing.dagbag.BundleDagBag] loc=dagbag.py:583
+2026-12-20T09:13:40.055019Z [info     ] Bulk-writing dags to db        [airflow.serialization.definitions.dag] count=2 loc=dag.py:247
+2026-12-20T09:13:40.082282Z [info     ] get next_dagrun_info_v2        [airflow.serialization.definitions.dag] last_automated_run_info=DagRunInfo(run_after=DateTime(2026, 12, 20, 0, 30, 0, tzinfo=Timezone('UTC')), data_interval=DataInterval(start=DateTime(2026, 12, 20, 0, 30, 0, tzinfo=Timezone('UTC')), end=DateTime(2026, 12, 20, 0, 30, 0, tzinfo=Timezone('UTC'))), partition_date=None, partition_key=None) loc=dag.py:491 next_info=DagRunInfo(run_after=DateTime(2026, 12, 21, 0, 30, 0, tzinfo=Timezone('UTC')), data_interval=DataInterval(start=DateTime(2026, 12, 21, 0, 30, 0, tzinfo=Timezone('UTC')), end=DateTime(2026, 12, 21, 0, 30, 0, tzinfo=Timezone('UTC'))), partition_date=None, partition_key=None)
+2026-12-20T09:13:40.082636Z [info     ] setting next dagrun info       [airflow.models.dag] loc=dag.py:901 next_dagrun='2026-12-21 00:30:00+00:00' next_dagrun_create_after='2026-12-21 00:30:00+00:00' next_dagrun_data_interval_end='2026-12-21 00:30:00+00:00' next_dagrun_data_interval_start='2026-12-21 00:30:00+00:00' next_dagrun_partition_date=None next_dagrun_partition_key=None
+2026-12-20T09:13:40.092614Z [info     ] get next_dagrun_info_v2        [airflow.serialization.definitions.dag] last_automated_run_info=DagRunInfo(run_after=DateTime(2026, 12, 20, 0, 30, 0, tzinfo=Timezone('UTC')), data_interval=DataInterval(start=DateTime(2026, 12, 20, 0, 30, 0, tzinfo=Timezone('UTC')), end=DateTime(2026, 12, 20, 0, 30, 0, tzinfo=Timezone('UTC'))), partition_date=None, partition_key=None) loc=dag.py:491 next_info=DagRunInfo(run_after=DateTime(2026, 12, 21, 0, 30, 0, tzinfo=Timezone('UTC')), data_interval=DataInterval(start=DateTime(2026, 12, 21, 0, 30, 0, tzinfo=Timezone('UTC')), end=DateTime(2026, 12, 21, 0, 30, 0, tzinfo=Timezone('UTC'))), partition_date=None, partition_key=None)
+2026-12-20T09:13:40.093729Z [info     ] setting next dagrun info       [airflow.models.dag] loc=dag.py:901 next_dagrun='2026-12-21 00:30:00+00:00' next_dagrun_create_after='2026-12-21 00:30:00+00:00' next_dagrun_data_interval_end='2026-12-21 00:30:00+00:00' next_dagrun_data_interval_start='2026-12-21 00:30:00+00:00' next_dagrun_partition_date=None next_dagrun_partition_key=None
+2026-12-20T09:13:40.911909Z [warning  ] starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement. [py.warnings] category=StarletteDeprecationWarning filename=/home/airflow/.local/lib/python3.13/site-packages/fastapi/middleware/wsgi.py lineno=1
+2026-12-20T09:13:41.623073Z [info     ] creating dag run               [airflow.serialization.definitions.dag] loc=dag.py:655 logical_date=DateTime(2026, 12, 20, 9, 13, 39, 830807, tzinfo=Timezone('UTC')) partition_key=None run_after=DateTime(2026, 12, 20, 9, 13, 39, 983188, tzinfo=Timezone('UTC')) run_id=manual__2026-12-20T09:13:39.983188+00:00
+2026-12-20T09:13:41.684851Z [info     ] Created dag run.               [airflow.models.dagrun] dagrun=<DagRun ipl_report @ 2026-12-20 09:13:39.830807+00:00: manual__2026-12-20T09:13:39.983188+00:00, state:running, queued_at: None. run_type: manual> loc=dagrun.py:3132
+2026-12-20T09:13:41.743986Z [info     ] [DAG TEST] starting task_id=download_matches map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1544
+2026-12-20T09:13:41.744808Z [info     ] [DAG TEST] running task <TaskInstance: ipl_report.download_matches manual__2026-12-20T09:13:39.983188+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a292ba-700a-7e81-9af3-82689eb5e65c> [airflow.sdk.definitions.dag] loc=dag.py:1547
+2026-12-20T09:13:42.219563Z [warning  ] Cadwyn 9.0 removed the changelog feature, so `changelog_url=None` does nothing. Remove this argument: Cadwyn 10.0 will raise a TypeError for it. [py.warnings] category=DeprecationWarning filename=/home/airflow/.local/lib/python3.13/site-packages/airflow/api_fastapi/execution_api/app.py lineno=313
+2026-12-20T09:13:45.944248Z [info     ] Task started                   [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-72a3-7b41-9980-4c97daa816a8 hostname=c30cffd14495 loc=task_instances.py:270 previous_state=queued ti_id=01a292ba-700a-7e81-9af3-82689eb5e65c
+2026-12-20T09:13:45.947445Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-72a3-7b41-9980-4c97daa816a8 loc=task_instances.py:307 rows_affected=1 ti_id=01a292ba-700a-7e81-9af3-82689eb5e65c
+2026-12-20T09:13:45.985950Z [info     ] Updating RenderedTaskInstanceFields [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-80fa-7f8d-a3bd-d1b27e71964f field_count=3 loc=task_instances.py:1366 ti_id=01a292ba-700a-7e81-9af3-82689eb5e65c
+Task instance is in running state
+ Previous state of the Task instance: TaskInstanceState.QUEUED
+Current task name:download_matches
+Dag name:ipl_report
+2026-12-20T09:13:46.000420Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2443
+downloaded 5214168 bytes to /tmp/ipl_json.zip
+2026-12-20T09:13:47.283567Z [info     ] Done. Returned value was: /tmp/ipl_json.zip [airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator] loc=python.py:242
+2026-12-20T09:13:47.283778Z [info     ] ::group::Post Execute          [task] loc=task_runner.py:1681
+2026-12-20T09:13:47.283974Z [info     ] Pushing xcom                   [task] loc=task_runner.py:2491 ti=RuntimeTaskInstance(id=UUID('01a292ba-700a-7e81-9af3-82689eb5e65c'), task_id='download_matches', dag_id='ipl_report', run_id='manual__2026-12-20T09:13:39.983188+00:00', try_number=1, dag_version_id=UUID('01a292b8-77ee-7655-b7be-58e96eea753f'), map_index=-1, region_id=UUID('00000000-0000-0000-0000-000000000000'), region_index=-1, hostname='c30cffd14495', context_carrier=None, queue='default', task=<Task(_PythonDecoratedOperator): download_matches>, max_tries=0, start_date=datetime.datetime(2026, 12, 20, 9, 13, 42, 307101, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, sentry_integration='')
+2026-12-20T09:13:47.325053Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-862a-7807-886f-455ae190f6eb loc=task_instances.py:723 new_state=success rows_affected=1 ti_id=01a292ba-700a-7e81-9af3-82689eb5e65c
+Task instance in success state
+ Previous state of the Task instance: TaskInstanceState.RUNNING
+Task operator:<Task(_PythonDecoratedOperator): download_matches>
+2026-12-20T09:13:47.330277Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2593
+2026-12-20T09:13:47.338581Z [info     ] [DAG TEST] end task task_id=download_matches map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1615
+2026-12-20T09:13:47.365324Z [info     ] [DAG TEST] starting task_id=count_runs map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1544
+2026-12-20T09:13:47.365603Z [info     ] [DAG TEST] running task <TaskInstance: ipl_report.count_runs manual__2026-12-20T09:13:39.983188+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a292ba-700b-7250-940e-974d8a2e114e> [airflow.sdk.definitions.dag] loc=dag.py:1547
+2026-12-20T09:13:47.394039Z [info     ] Task started                   [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-866f-7056-be74-a29d543ecd9c hostname=c30cffd14495 loc=task_instances.py:270 previous_state=queued ti_id=01a292ba-700b-7250-940e-974d8a2e114e
+2026-12-20T09:13:47.396077Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-866f-7056-be74-a29d543ecd9c loc=task_instances.py:307 rows_affected=1 ti_id=01a292ba-700b-7250-940e-974d8a2e114e
+2026-12-20T09:13:47.495049Z [info     ] Updating RenderedTaskInstanceFields [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-86d5-77c7-ac68-71b875e4dee0 field_count=3 loc=task_instances.py:1366 ti_id=01a292ba-700b-7250-940e-974d8a2e114e
+Task instance is in running state
+ Previous state of the Task instance: TaskInstanceState.QUEUED
+Current task name:count_runs
+Dag name:ipl_report
+2026-12-20T09:13:47.503666Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2443
+matches in the file: 1243
+latest match: 2026-05-31 Gujarat Titans vs Royal Challengers Bengaluru
+2026-12-20T09:13:48.250065Z [info     ] Done. Returned value was: {'date': '2026-05-31', 'runs': {'B Sai Sudharsan': 12, 'Shubman Gill': 10, 'N Sindhu': 20, 'JC Buttler': 19, 'Washington Sundar': 50, 'Arshad Khan': 15, 'R Tewatia': 7, 'JO Holder': 7, 'Rashid Khan': 7, 'K Rabada': 3, 'VR Iyer': 32, 'V Kohli': 75, 'D Padikkal': 1, 'RM Patidar': 15, 'KH Pandya': 1, 'TH David': 24, 'JM Sharma': 11}} [airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator] loc=python.py:242
+2026-12-20T09:13:48.250287Z [info     ] ::group::Post Execute          [task] loc=task_runner.py:1681
+2026-12-20T09:13:48.250397Z [info     ] Pushing xcom                   [task] loc=task_runner.py:2491 ti=RuntimeTaskInstance(id=UUID('01a292ba-700b-7250-940e-974d8a2e114e'), task_id='count_runs', dag_id='ipl_report', run_id='manual__2026-12-20T09:13:39.983188+00:00', try_number=1, dag_version_id=UUID('01a292b8-77ee-7655-b7be-58e96eea753f'), map_index=-1, region_id=UUID('00000000-0000-0000-0000-000000000000'), region_index=-1, hostname='c30cffd14495', context_carrier=None, queue='default', task=<Task(_PythonDecoratedOperator): count_runs>, max_tries=0, start_date=datetime.datetime(2026, 12, 20, 9, 13, 47, 374991, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, sentry_integration='')
+2026-12-20T09:13:48.275035Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-89e9-7779-b15f-6f8154245c62 loc=task_instances.py:723 new_state=success rows_affected=1 ti_id=01a292ba-700b-7250-940e-974d8a2e114e
+Task instance in success state
+ Previous state of the Task instance: TaskInstanceState.RUNNING
+Task operator:<Task(_PythonDecoratedOperator): count_runs>
+2026-12-20T09:13:48.279594Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2593
+2026-12-20T09:13:48.284821Z [info     ] [DAG TEST] end task task_id=count_runs map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1615
+2026-12-20T09:13:48.295586Z [info     ] [DAG TEST] starting task_id=check_data map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1544
+2026-12-20T09:13:48.295703Z [info     ] [DAG TEST] running task <TaskInstance: ipl_report.check_data manual__2026-12-20T09:13:39.983188+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a292ba-700c-7484-8989-1a7823c8f92e> [airflow.sdk.definitions.dag] loc=dag.py:1547
+2026-12-20T09:13:48.308090Z [info     ] Task started                   [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-8a09-7b17-9f3f-85337783e4c8 hostname=c30cffd14495 loc=task_instances.py:270 previous_state=queued ti_id=01a292ba-700c-7484-8989-1a7823c8f92e
+2026-12-20T09:13:48.310108Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-8a09-7b17-9f3f-85337783e4c8 loc=task_instances.py:307 rows_affected=1 ti_id=01a292ba-700c-7484-8989-1a7823c8f92e
+2026-12-20T09:13:48.344295Z [info     ] Updating RenderedTaskInstanceFields [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-8a33-7166-bb36-1f0c4dee7144 field_count=3 loc=task_instances.py:1366 ti_id=01a292ba-700c-7484-8989-1a7823c8f92e
+Task instance is in running state
+ Previous state of the Task instance: TaskInstanceState.QUEUED
+Current task name:check_data
+Dag name:ipl_report
+2026-12-20T09:13:48.352775Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2443
+2026-12-20T09:13:48.353028Z [info     ] Done. Returned value was: {'date': '2026-05-31', 'runs': {'V Kohli': 75, 'VR Iyer': 32, 'K Rabada': 3, 'N Sindhu': 20, 'TH David': 24, 'JM Sharma': 11, 'JO Holder': 7, 'KH Pandya': 1, 'R Tewatia': 7, 'D Padikkal': 1, 'JC Buttler': 19, 'RM Patidar': 15, 'Arshad Khan': 15, 'Rashid Khan': 7, 'Shubman Gill': 10, 'B Sai Sudharsan': 12, 'Washington Sundar': 50}} [airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator] loc=python.py:242
+2026-12-20T09:13:48.353096Z [info     ] ::group::Post Execute          [task] loc=task_runner.py:1681
+2026-12-20T09:13:48.353171Z [info     ] Pushing xcom                   [task] loc=task_runner.py:2491 ti=RuntimeTaskInstance(id=UUID('01a292ba-700c-7484-8989-1a7823c8f92e'), task_id='check_data', dag_id='ipl_report', run_id='manual__2026-12-20T09:13:39.983188+00:00', try_number=1, dag_version_id=UUID('01a292b8-77ee-7655-b7be-58e96eea753f'), map_index=-1, region_id=UUID('00000000-0000-0000-0000-000000000000'), region_index=-1, hostname='c30cffd14495', context_carrier=None, queue='default', task=<Task(_PythonDecoratedOperator): check_data>, max_tries=0, start_date=datetime.datetime(2026, 12, 20, 9, 13, 48, 297348, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, sentry_integration='')
+2026-12-20T09:13:48.384420Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-8a55-7a4a-b79b-a05bfddd6b09 loc=task_instances.py:723 new_state=success rows_affected=1 ti_id=01a292ba-700c-7484-8989-1a7823c8f92e
+Task instance in success state
+ Previous state of the Task instance: TaskInstanceState.RUNNING
+Task operator:<Task(_PythonDecoratedOperator): check_data>
+2026-12-20T09:13:48.389256Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2593
+2026-12-20T09:13:48.394078Z [info     ] [DAG TEST] end task task_id=check_data map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1615
+2026-12-20T09:13:48.402187Z [info     ] [DAG TEST] starting task_id=update_report map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1544
+2026-12-20T09:13:48.402304Z [info     ] [DAG TEST] running task <TaskInstance: ipl_report.update_report manual__2026-12-20T09:13:39.983188+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a292ba-700e-7019-ad9c-e3a317a83fb1> [airflow.sdk.definitions.dag] loc=dag.py:1547
+2026-12-20T09:13:48.414492Z [info     ] Task started                   [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-8a74-75d5-b431-9853a9442241 hostname=c30cffd14495 loc=task_instances.py:270 previous_state=queued ti_id=01a292ba-700e-7019-ad9c-e3a317a83fb1
+2026-12-20T09:13:48.416105Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-8a74-75d5-b431-9853a9442241 loc=task_instances.py:307 rows_affected=1 ti_id=01a292ba-700e-7019-ad9c-e3a317a83fb1
+2026-12-20T09:13:48.463133Z [info     ] Updating RenderedTaskInstanceFields [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-8aa8-77d5-b5fe-d26ff640e99d field_count=3 loc=task_instances.py:1366 ti_id=01a292ba-700e-7019-ad9c-e3a317a83fb1
+Task instance is in running state
+ Previous state of the Task instance: TaskInstanceState.QUEUED
+Current task name:update_report
+Dag name:ipl_report
+2026-12-20T09:13:48.471819Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2443
+REPORT: V Kohli 75
+REPORT: Washington Sundar 50
+REPORT: VR Iyer 32
+2026-12-20T09:13:48.472514Z [info     ] Done. Returned value was: None [airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator] loc=python.py:242
+2026-12-20T09:13:48.472692Z [info     ] ::group::Post Execute          [task] loc=task_runner.py:1681
+2026-12-20T09:13:48.483447Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-8ab9-7b4f-81f4-8aa3f75d0b30 loc=task_instances.py:723 new_state=success rows_affected=1 ti_id=01a292ba-700e-7019-ad9c-e3a317a83fb1
+Task instance in success state
+ Previous state of the Task instance: TaskInstanceState.RUNNING
+Task operator:<Task(_PythonDecoratedOperator): update_report>
+2026-12-20T09:13:48.488124Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2593
+2026-12-20T09:13:48.493370Z [info     ] [DAG TEST] end task task_id=update_report map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1615
+2026-12-20T09:13:48.493517Z [info     ] [DAG TEST] starting task_id=save_runs map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1544
+2026-12-20T09:13:48.493588Z [info     ] [DAG TEST] running task <TaskInstance: ipl_report.save_runs manual__2026-12-20T09:13:39.983188+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a292ba-700d-755d-9891-8d193d47362d> [airflow.sdk.definitions.dag] loc=dag.py:1547
+2026-12-20T09:13:48.509535Z [info     ] Task started                   [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-8ad3-7a3e-ba87-0835acba757d hostname=c30cffd14495 loc=task_instances.py:270 previous_state=queued ti_id=01a292ba-700d-755d-9891-8d193d47362d
+2026-12-20T09:13:48.511296Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-8ad3-7a3e-ba87-0835acba757d loc=task_instances.py:307 rows_affected=1 ti_id=01a292ba-700d-755d-9891-8d193d47362d
+2026-12-20T09:13:48.549035Z [info     ] Updating RenderedTaskInstanceFields [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-8afe-7126-bdb4-f6f1c3bcbe49 field_count=3 loc=task_instances.py:1366 ti_id=01a292ba-700d-755d-9891-8d193d47362d
+Task instance is in running state
+ Previous state of the Task instance: TaskInstanceState.QUEUED
+Current task name:save_runs
+Dag name:ipl_report
+2026-12-20T09:13:48.558151Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2443
+2026-12-20T09:13:48.576666Z [info     ] Running statement: 
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+, parameters: ('2026-05-31', 'V Kohli', 75) [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:899
+2026-12-20T09:13:48.805389Z [info     ] Rows affected: 1               [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:917
+2026-12-20T09:13:48.812474Z [info     ] Running statement: 
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+, parameters: ('2026-05-31', 'VR Iyer', 32) [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:899
+2026-12-20T09:13:48.813699Z [info     ] Rows affected: 1               [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:917
+2026-12-20T09:13:48.820266Z [info     ] Running statement: 
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+, parameters: ('2026-05-31', 'K Rabada', 3) [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:899
+2026-12-20T09:13:48.821388Z [info     ] Rows affected: 1               [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:917
+2026-12-20T09:13:48.827416Z [info     ] Running statement: 
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+, parameters: ('2026-05-31', 'N Sindhu', 20) [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:899
+2026-12-20T09:13:48.828435Z [info     ] Rows affected: 1               [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:917
+2026-12-20T09:13:48.834161Z [info     ] Running statement: 
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+, parameters: ('2026-05-31', 'TH David', 24) [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:899
+2026-12-20T09:13:48.835160Z [info     ] Rows affected: 1               [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:917
+2026-12-20T09:13:48.840744Z [info     ] Running statement: 
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+, parameters: ('2026-05-31', 'JM Sharma', 11) [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:899
+2026-12-20T09:13:48.841764Z [info     ] Rows affected: 1               [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:917
+2026-12-20T09:13:48.847712Z [info     ] Running statement: 
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+, parameters: ('2026-05-31', 'JO Holder', 7) [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:899
+2026-12-20T09:13:48.848679Z [info     ] Rows affected: 1               [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:917
+2026-12-20T09:13:48.854265Z [info     ] Running statement: 
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+, parameters: ('2026-05-31', 'KH Pandya', 1) [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:899
+2026-12-20T09:13:48.855318Z [info     ] Rows affected: 1               [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:917
+2026-12-20T09:13:48.860963Z [info     ] Running statement: 
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+, parameters: ('2026-05-31', 'R Tewatia', 7) [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:899
+2026-12-20T09:13:48.862001Z [info     ] Rows affected: 1               [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:917
+2026-12-20T09:13:48.867910Z [info     ] Running statement: 
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+, parameters: ('2026-05-31', 'D Padikkal', 1) [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:899
+2026-12-20T09:13:48.868891Z [info     ] Rows affected: 1               [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:917
+2026-12-20T09:13:48.874565Z [info     ] Running statement: 
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+, parameters: ('2026-05-31', 'JC Buttler', 19) [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:899
+2026-12-20T09:13:48.875697Z [info     ] Rows affected: 1               [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:917
+2026-12-20T09:13:48.881609Z [info     ] Running statement: 
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+, parameters: ('2026-05-31', 'RM Patidar', 15) [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:899
+2026-12-20T09:13:48.882764Z [info     ] Rows affected: 1               [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:917
+2026-12-20T09:13:48.889300Z [info     ] Running statement: 
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+, parameters: ('2026-05-31', 'Arshad Khan', 15) [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:899
+2026-12-20T09:13:48.890286Z [info     ] Rows affected: 1               [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:917
+2026-12-20T09:13:48.896306Z [info     ] Running statement: 
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+, parameters: ('2026-05-31', 'Rashid Khan', 7) [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:899
+2026-12-20T09:13:48.897336Z [info     ] Rows affected: 1               [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:917
+2026-12-20T09:13:48.903228Z [info     ] Running statement: 
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+, parameters: ('2026-05-31', 'Shubman Gill', 10) [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:899
+2026-12-20T09:13:48.904284Z [info     ] Rows affected: 1               [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:917
+2026-12-20T09:13:48.909911Z [info     ] Running statement: 
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+, parameters: ('2026-05-31', 'B Sai Sudharsan', 12) [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:899
+2026-12-20T09:13:48.910846Z [info     ] Rows affected: 1               [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:917
+2026-12-20T09:13:48.916358Z [info     ] Running statement: 
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+, parameters: ('2026-05-31', 'Washington Sundar', 50) [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:899
+2026-12-20T09:13:48.917317Z [info     ] Rows affected: 1               [airflow.task.hooks.airflow.providers.postgres.hooks.postgres.PostgresHook] loc=sql.py:917
+saved 17 rows
+2026-12-20T09:13:48.917947Z [info     ] Done. Returned value was: None [airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator] loc=python.py:242
+2026-12-20T09:13:48.918074Z [info     ] ::group::Post Execute          [task] loc=task_runner.py:1681
+2026-12-20T09:13:48.935260Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a292ba-8c77-7b6e-9c46-c6c3a8c33ddd loc=task_instances.py:723 new_state=success rows_affected=1 ti_id=01a292ba-700d-755d-9891-8d193d47362d
+Task instance in success state
+ Previous state of the Task instance: TaskInstanceState.RUNNING
+Task operator:<Task(_PythonDecoratedOperator): save_runs>
+2026-12-20T09:13:48.940819Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2593
+2026-12-20T09:13:48.947384Z [info     ] [DAG TEST] end task task_id=save_runs map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1615
+2026-12-20T09:13:48.950230Z [info     ] Marking run <DagRun ipl_report @ 2026-12-20 09:13:39.830807+00:00: manual__2026-12-20T09:13:39.983188+00:00, state:running, queued_at: None. run_type: manual> successful [airflow.models.dagrun.DagRun] loc=dagrun.py:1412
+Dag run in success state
+Dag run start:2026-12-20 09:13:41.620622+00:00 end:2026-12-20 09:13:48.950326+00:00
+2026-12-20T09:13:48.950954Z [info     ] DagRun Finished: dag_id=ipl_report, logical_date=2026-12-20 09:13:39.830807+00:00, run_id=manual__2026-12-20T09:13:39.983188+00:00, run_start_date=2026-12-20 09:13:41.620622+00:00, run_end_date=2026-12-20 09:13:48.950326+00:00, run_duration=7.329704, state=success, run_type=manual, data_interval_start=2026-12-20 09:13:39.830807+00:00, data_interval_end=2026-12-20 09:13:39.830807+00:00, partition_key=None, [airflow.models.dagrun.DagRun] loc=dagrun.py:1473

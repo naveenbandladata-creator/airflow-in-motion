@@ -1,0 +1,3 @@
+E       Failed: DID NOT RAISE ValueError
+FAILED test_ipl_report.py::test_check_stops_an_empty_match - Failed: DID NOT ...
+1 failed, 1 passed in 1.58s

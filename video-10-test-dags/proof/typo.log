@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/tmp/ipl_report.py", line 74, in <module>
+    dag_object = ipl_report()
+  File "/home/airflow/.local/lib/python3.13/site-packages/airflow/sdk/definitions/dag.py", line 1748, in factory
+    r = f(**f_kwargs)
+  File "/tmp/ipl_report.py", line 72, in ipl_report
+    update_report(reslt)
+                  ^^^^^
+NameError: name 'reslt' is not defined. Did you mean: 'result'?
