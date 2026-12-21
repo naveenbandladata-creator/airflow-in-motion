@@ -1,0 +1,93 @@
+import json, zipfile
+import pendulum, requests
+from datetime import datetime, timedelta
+from airflow.sdk import dag, task
+from airflow.providers.postgres.hooks.postgres import PostgresHook
+from airflow.providers.smtp.notifications.smtp import SmtpNotifier
+from airflow.providers.common.sql.operators.sql import SQLExecuteQueryOperator
+
+CREATE_SQL = """
+    CREATE TABLE IF NOT EXISTS batting (
+        match_date date, batter text, runs int,
+        PRIMARY KEY (match_date, batter)
+    )
+"""
+
+SAVE_SQL = """
+    INSERT INTO batting VALUES (%s, %s, %s)
+    ON CONFLICT (match_date, batter) DO UPDATE SET runs = EXCLUDED.runs
+"""
+
+URL = "https://cricsheet.org/downloads/ipl_json.zip"
+
+@dag(
+    schedule="0 6 * * *",
+    start_date=pendulum.datetime(2026, 12, 1, tz="Asia/Kolkata"),
+    catchup=False,
+    on_failure_callback=SmtpNotifier(
+        to="priya@example.com",
+        subject="Airflow: {{ dag.dag_id }} failed",
+        html_content="Run {{ run_id }} failed. Open Airflow and check the red step.",
+    ),
+)
+def ipl_report():
+    @task(retries=8, retry_delay=timedelta(seconds=15))
+    def download_matches():
+        r = requests.get(URL, headers={"User-Agent": "Mozilla/5.0"}, timeout=60)
+        if not r.content.startswith(b"PK"):
+            raise ValueError("Got a web page, not the zip file")
+        path = "/tmp/ipl_json.zip"
+        with open(path, "wb") as f:
+            f.write(r.content)
+        print("downloaded", len(r.content), "bytes to", path)
+        return path
+
+    @task
+    def count_runs(path, day):
+        z = zipfile.ZipFile(path)
+        files = [n for n in z.namelist() if n.endswith(".json")]
+        matches = [json.loads(z.read(n)) for n in files]
+        day = datetime.now().strftime("%Y-%m-%d")
+        todays = [m for m in matches if m["info"]["dates"][0] == day]
+        print("run date:", day, "| matches that day:", len(todays))
+        runs = {}
+        for match in todays:
+            print("match:", " vs ".join(match["info"]["teams"]))
+            for innings in match["innings"]:
+                for over in innings["overs"]:
+                    for ball in over["deliveries"]:
+                        runs[ball["batter"]] = runs.get(ball["batter"], 0) + ball["runs"]["batter"]
+        return {"date": day, "runs": runs}
+
+    @task
+    def update_report(result):
+        top = sorted(result["runs"].items(), key=lambda kv: kv[1], reverse=True)[:3]
+        for name, r in top:
+            print("REPORT:", name, r)
+
+    @task
+    def save_runs(result):
+        hook = PostgresHook(postgres_conn_id="ipl_db")
+        for batter, runs in result["runs"].items():
+            hook.run(SAVE_SQL, parameters=(result["date"], batter, runs))
+        print("saved", len(result["runs"]), "rows")
+
+    @task
+    def check_data(result):
+        if len(result["runs"]) == 0:
+            raise ValueError("No batters found: the match file looks empty")
+        return result
+
+    create_table = SQLExecuteQueryOperator(
+        task_id="create_table", conn_id="ipl_db", sql=CREATE_SQL
+    )
+    path = download_matches()
+    create_table >> path
+    result = check_data(count_runs(path, day="{{ ds }}"))
+    save_runs(result)
+    update_report(result)
+
+dag_object = ipl_report()
+
+if __name__ == "__main__":
+    dag_object.test()
