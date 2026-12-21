@@ -1,0 +1,4 @@
+failed
+clean_sales upstream_failed
+update_report upstream_failed
+download_sales success
