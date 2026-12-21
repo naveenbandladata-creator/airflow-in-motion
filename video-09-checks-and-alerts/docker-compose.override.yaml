@@ -1,0 +1,5 @@
+services:
+  mailpit:
+    image: ghcr.io/axllent/mailpit:latest
+    ports:
+      - "8025:8025"
