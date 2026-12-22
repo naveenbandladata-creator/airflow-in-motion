@@ -1,0 +1,26 @@
+Real results, 22 Dec 2026. Airflow 3.4.1, common-sql provider 3.2.0. Run date 2026-06-01, match day 2026-05-31.
+We deleted the 17 rows of that day first. "Broken save": we switched off the line that writes, the print stayed.
+
+1. Broken save, no SQL check
+   ipl_report: success. Log: saved 17 rows
+   batting: 18751 rows in all, 0 for the day. Email: no runs found
+
+2. Broken save, check on the whole batting table
+   ipl_report: success. Check: [('has_rows', 1)], All tests have passed
+   batting: 18751 rows in all, 0 for the day. Email: no runs found
+
+3. Broken save, check on the staging table
+   ipl_report: failed. AirflowException: Test failed.  [('has_rows', 0)]
+   batting did not change. ipl_publish did not start. The staging table was dropped.
+   Email: Airflow: ipl_report failed
+
+4. Save repaired, three checks on the staging table
+   ipl_report: success. [('has_rows', 1), ('has_team', 1), ('score_ok', 1)]
+   batting: 18768 rows in all, 17 for the day
+   Email: V Kohli 75, Washington Sundar 50, VR Iyer 32
+
+5. Rest day (match day 2026-05-30)
+   ipl_report: success, the save and the check were skipped.
+
+6. ipl_seasons, started by hand
+   success, 19 seasons. batting still has 18768 rows. ipl_publish did not start.
