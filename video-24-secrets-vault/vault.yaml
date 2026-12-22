@@ -1,0 +1,17 @@
+# Ep 24: the normal lab files stay unchanged. This file adds the safe (Vault) and the settings.
+# VAULT_ROOT_KEY and VAULT_READ_KEY come from your own shell. They are never written in a file.
+x-secrets: &s
+  environment:
+    AIRFLOW__SECRETS__BACKEND: airflow.providers.hashicorp.secrets.vault.VaultBackend
+    AIRFLOW__SECRETS__BACKEND_KWARGS: '{"url": "http://vault:8200", "token": "${VAULT_READ_KEY:?}", "mount_point": "secret", "connections_path": "${VAULT_FOLDER:-connections}", "variables_path": null, "config_path": null}'
+services:
+  airflow-apiserver: *s
+  airflow-scheduler: *s
+  airflow-dag-processor: *s
+  airflow-worker: *s
+  airflow-triggerer: *s
+  vault:
+    image: hashicorp/vault:2.2.3
+    environment: {VAULT_DEV_ROOT_TOKEN_ID: "${VAULT_ROOT_KEY:?}", VAULT_DEV_LISTEN_ADDRESS: "0.0.0.0:8200"}
+    cap_add: [IPC_LOCK]
+    volumes: ["./setup-vault.sh:/setup-vault.sh:ro"]
