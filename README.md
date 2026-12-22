@@ -58,6 +58,7 @@ Data: [Cricsheet](https://cricsheet.org) IPL match files, Open Data Commons Attr
 | # | Episode | Branch |
 |---|---|---|
 | 24 | [Airflow Connections: Is Your Password Safe? Move It to Vault](https://youtu.be/3r5V5crCYsM) | `p3-ep24-secrets` |
+| 25 | [All Green, but the Data Is Wrong: Airflow SQL Checks](https://youtu.be/JWCBfMGFvH8) | `p3-ep25-sql-checks` |
 
 The `team-project` folder belongs to the Git & GitHub in Motion series.
 Use the branch names in this table. Other `ep15-*` to `ep33-*` branches are from the first version of this series; the ones from Ep 24 on will be replaced as new episodes come out.
