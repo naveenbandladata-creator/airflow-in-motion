@@ -43,6 +43,15 @@ Data: [Cricsheet](https://cricsheet.org) IPL match files, Open Data Commons Attr
 | 12 | [Airflow Operators vs Hooks: Let the Dag Create the Table](https://youtu.be/wCMWAjQ1NQY) | `ep12-operators-hooks` |
 | 13 | [Airflow Templates and the Run Date: Process Any Date with {{ ds }}](https://youtu.be/K7MoVX_RvWU) | `ep13-any-date` |
 | 14 | [Airflow Branching and Trigger Rules: Handle Days With No Data](https://youtu.be/BPjzNJozoEs) | `ep14-rest-day-branch` |
+| 15 | [Airflow Variables and Params: Change Settings Without Editing Code](https://youtu.be/FsydrCZXP8c) | `ep15-variables-params` |
+| 16 | [Airflow Dynamic Task Mapping: expand() Explained with Real IPL Data](https://youtu.be/LuVgqMgRFBI) | `ep16-season-mapping` |
+| 17 | [Airflow Task Groups: Clean Up a Messy Dag (and the Branch Error)](https://youtu.be/J5UiYlH30eo) | `ep17-task-groups` |
+| 18 | [Airflow Setup and Teardown: Clean Up Without Hiding Failures](https://youtu.be/OnGabc7ospc) | `ep18-setup-teardown` |
+| 19 | [Airflow Sensors: Wait for a File (and the 7-Day Timeout Trap)](https://youtu.be/poN8scLpCGA) | `ep19-file-sensor` |
+| 20 | [Airflow Deferrable Sensors, Pools and the Triggerer Explained](https://youtu.be/rw2RgwIPlho) | `ep20-deferrable-pools` |
+| 21 | [Airflow Assets: Start a Dag When the Data Is Ready (Not at 7 AM)](https://youtu.be/2Qt5wf_jWuo) | `ep21-assets` |
+| 22 | [Airflow Deadline Alerts: Know When a Dag Is Late (sla Is Gone)](https://youtu.be/e691mw89IeM) | `ep22-deadline-alert` |
+| 23 | [Airflow Project + 12 Real Errors and Their Fixes (Errors Clinic)](https://youtu.be/W5b7tR8Orc8) | `ep23-phase2-project` |
 
 The `team-project` folder belongs to the Git & GitHub in Motion series.
-Branches `ep15-*` to `ep33-*` are from the first version of this series and will be replaced as new episodes come out.
+Use the branch names in this table. Other `ep15-*` to `ep33-*` branches are from the first version of this series; the ones from Ep 24 on will be replaced as new episodes come out.
