@@ -25,7 +25,7 @@ Each `video-NN-*` folder has a `README.md` with the commands and what happened i
 Data: [Cricsheet](https://cricsheet.org) IPL match files, Open Data Commons Attribution License.
 
 ## Phase 1: from zero to a working pipeline (Ep 1-11)
-## Phase 2: write dags like a pro (Ep 12 onwards, in progress)
+## Phase 2: write dags like a pro (Ep 12-23)
 
 | # | Episode | Branch |
 |---|---|---|
@@ -52,6 +52,12 @@ Data: [Cricsheet](https://cricsheet.org) IPL match files, Open Data Commons Attr
 | 21 | [Airflow Assets: Start a Dag When the Data Is Ready (Not at 7 AM)](https://youtu.be/2Qt5wf_jWuo) | `ep21-assets` |
 | 22 | [Airflow Deadline Alerts: Know When a Dag Is Late (sla Is Gone)](https://youtu.be/e691mw89IeM) | `ep22-deadline-alert` |
 | 23 | [Airflow Project + 12 Real Errors and Their Fixes (Errors Clinic)](https://youtu.be/W5b7tR8Orc8) | `ep23-phase2-project` |
+
+## Phase 3: connect real tools (Ep 24 onwards, in progress)
+
+| # | Episode | Branch |
+|---|---|---|
+| 24 | [Airflow Connections: Is Your Password Safe? Move It to Vault](https://youtu.be/3r5V5crCYsM) | `p3-ep24-secrets` |
 
 The `team-project` folder belongs to the Git & GitHub in Motion series.
 Use the branch names in this table. Other `ep15-*` to `ep33-*` branches are from the first version of this series; the ones from Ep 24 on will be replaced as new episodes come out.

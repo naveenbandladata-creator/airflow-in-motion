@@ -1,0 +1,27 @@
+Real results, 22 Dec 2026. Airflow 3.4.1, Vault 2.2.3, Vault provider 4.8.5. Demo user, deleted after the lab.
+
+1. Before: select conn_id, password from connection
+   ipl_db | cricket-demo-1        (is_encrypted = f, no FERNET_KEY in this lab)
+
+2. Wrong folder (connection), old copy still in Airflow
+   ipl_report: success. No warning in the Airflow logs.
+   Vault's own log: read secret/data/connection/ipl_db -> permission denied
+
+3. Wrong folder, old copy deleted
+   create_table: failed
+   AirflowNotFoundException: The conn_id `ipl_db` isn't defined
+
+4. Right folder (connections), no old copy
+   ipl_report: success, saved 17 rows
+   Vault's own log: read secret/data/connections/ipl_db -> ok
+
+5. Print the password in a step
+   password: ***
+   backwards: 1-omed-tekcirc
+
+6. Write with the small key
+   Code: 403. Errors: * permission denied
+   The key lives 768 hours (32 days).
+
+7. Email connection only in the safe
+   send_report: success, the report for 2026-05-31 arrived.
