@@ -1,0 +1,6 @@
+Airflow 3.4.1, 26 Dec 2026
+role User deletes ipl_report on the screen: "Dag has been successfully deleted."
+back in the list after 6 s and 24 s (two tries, dag folder read every 30 s in our lab), paused, 0 runs (4 before), rows in our own table unchanged
+audit log: delete_dag, Arjun Intern, ipl_report
+role Viewer: delete -> Access Denied (403), start a run -> 403, connections -> 403, list dags -> 200
+role Analyst (only scorer_file): sees scorer_file, start 200, switch off 200, delete 403; ipl_report 403
