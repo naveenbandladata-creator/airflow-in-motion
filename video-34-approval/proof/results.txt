@@ -1,0 +1,7 @@
+26 Dec 2026, match day 2026-05-16
+wrong file: check_stage success, question shows FH Allen 93, Shubman Gill 85, JC Buttler 57, B Sai Sudharsan 53, C Green 52
+Arjun (Viewer): 403 Forbidden. Priya (User): Reject -> data_ready skipped, run success, no email
+right file: question shows A Raghuvanshi 82; scheduler, worker and triggerer restarted while it waited, still awaiting_input
+Approve -> data_ready success, email: FH Allen 93, Shubman Gill 85, A Raghuvanshi 82
+limit 1 minute, no answer: ask_priya success (Reject), data_ready skipped
+rest day 2026-05-30: ask_priya skipped, data_ready success
