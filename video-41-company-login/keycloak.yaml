@@ -1,0 +1,14 @@
+# Ep 41: our company login. For practice only: it runs in dev mode, and the people have simple passwords.
+services:
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.4
+    command: start-dev --import-realm
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${KEYCLOAK_ADMIN_PW:?}
+      KC_HOSTNAME: http://localhost:8180
+      KC_HOSTNAME_BACKCHANNEL_DYNAMIC: "true"
+      AIRFLOW_LOGIN_KEY: ${AIRFLOW_LOGIN_KEY:?}
+      JAVA_OPTS_KC_HEAP: "-Xms128m -Xmx384m"
+    ports: ["8180:8080"]
+    volumes: ["./keycloak:/opt/keycloak/data/import:ro"]

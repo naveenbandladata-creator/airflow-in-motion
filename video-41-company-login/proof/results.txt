@@ -1,0 +1,7 @@
+27 Dec 2026
+priya (platform-admins): logged in, role Admin, 18 dags
+arjun (data-interns), group not on the list: logged in, role Public, 403 Forbidden, No Dags found
+arjun, after one more line and a restart of the API server: role Viewer, 18 dags
+ravi disabled in Keycloak: "Account is disabled, contact your administrator."
+ravi's window that was open before: still shows 18 dags 40 s after the account was closed
+password login for the website user: 401 Invalid credentials

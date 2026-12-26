@@ -1,0 +1,104 @@
+{
+ "realm": "ipl",
+ "enabled": true,
+ "displayName": "IPL company",
+ "groups": [
+  {
+   "name": "platform-admins"
+  },
+  {
+   "name": "data-team"
+  },
+  {
+   "name": "data-interns"
+  }
+ ],
+ "users": [
+  {
+   "username": "priya",
+   "enabled": true,
+   "emailVerified": true,
+   "firstName": "Priya",
+   "lastName": "Owner",
+   "email": "priya@company.example.com",
+   "credentials": [
+    {
+     "type": "password",
+     "value": "priya-company",
+     "temporary": false
+    }
+   ],
+   "groups": [
+    "platform-admins"
+   ]
+  },
+  {
+   "username": "ravi",
+   "enabled": true,
+   "emailVerified": true,
+   "firstName": "Ravi",
+   "lastName": "Engineer",
+   "email": "ravi@company.example.com",
+   "credentials": [
+    {
+     "type": "password",
+     "value": "ravi-company",
+     "temporary": false
+    }
+   ],
+   "groups": [
+    "data-team"
+   ]
+  },
+  {
+   "username": "arjun",
+   "enabled": true,
+   "emailVerified": true,
+   "firstName": "Arjun",
+   "lastName": "Intern",
+   "email": "arjun@company.example.com",
+   "credentials": [
+    {
+     "type": "password",
+     "value": "arjun-company",
+     "temporary": false
+    }
+   ],
+   "groups": [
+    "data-interns"
+   ]
+  }
+ ],
+ "clients": [
+  {
+   "clientId": "airflow",
+   "name": "Airflow",
+   "enabled": true,
+   "protocol": "openid-connect",
+   "publicClient": false,
+   "secret": "${AIRFLOW_LOGIN_KEY}",
+   "standardFlowEnabled": true,
+   "directAccessGrantsEnabled": false,
+   "redirectUris": [
+    "http://localhost:8080/*"
+   ],
+   "webOrigins": [
+    "http://localhost:8080"
+   ],
+   "protocolMappers": [
+    {
+     "name": "groups",
+     "protocol": "openid-connect",
+     "protocolMapper": "oidc-group-membership-mapper",
+     "config": {
+      "claim.name": "groups",
+      "full.path": "false",
+      "id.token.claim": "true",
+      "access.token.claim": "true",
+      "userinfo.token.claim": "true"
+     }
+    }
+   ]
+  }
+ ]
+}
