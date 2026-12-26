@@ -1,0 +1,9 @@
+27 Dec 2026, copy of the lab database
+                              runs  steps  log entries  size
+before                          96    709         1952  19.5 MB
+clean before 2027-01-01          5      0            0  25.2 MB
+restored from the backup        96    709         1952  19.5 MB  (3.3 s)
+clean before 2026-12-26 18:00   33    448          955  24.6 MB
+db drop-archived (29 tables)    33    448          956  19.7 MB
+vacuum full                     33    448          956  12.5 MB
+batting: 18768 rows in the original and in the restored database
