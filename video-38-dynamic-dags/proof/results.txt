@@ -1,0 +1,6 @@
+27 Dec 2026
+list from the database: 10 dags; the table was read 4 times in 2 minutes
+wrong password: 0 dags, import error: password authentication failed for user "airflow"
+list from teams.json, password still wrong: 10 dags
+check_dag.py: FileNotFoundError: '/opt/airflow/dag-processor' until .airflowignore hid it
+one more line in teams.json: 11 dags after 38 s (our lab looks into Git every 30 s)
