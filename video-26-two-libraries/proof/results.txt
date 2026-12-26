@@ -1,0 +1,16 @@
+Airflow 3.4.1, official docker compose, 26 Dec 2026, 2 CPUs
+
+1. docker build with mistakes/Dockerfile
+   ModuleNotFoundError: No module named 'pkg_resources'
+   ERROR: Failed to build 'pandas' when getting requirements to build wheel
+
+2. old_library, seconds per step (run 1 / run 2 / run 3)
+   new_folder_every_run   3.0 / 2.7 / 1.3    Python 3.11.18 pandas 1.5.3
+   keep_the_folder        1.9 / 0.9 / 0.4    Python 3.11.18 pandas 1.5.3
+   inside_the_image       1.4 / 0.5 / 0.6    Python 3.11.18 pandas 1.5.3
+   normal_step            Python 3.13.18
+
+3. no_internet, new worker container, pypi.org blocked with /etc/hosts
+   new_folder_every_run   failed   Failed to fetch: https://pypi.org/simple/pip/
+   keep_the_folder        failed   Failed to fetch: https://pypi.org/simple/setuptools/
+   inside_the_image       success  Python 3.11.18 pandas 1.5.3
