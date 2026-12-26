@@ -1,0 +1,6 @@
+26 Dec 2026, batting: 18768 rows, 947 match days
+one_big_box, top_batters broken: try 1 and try 2 both print "OK created" for stg_batting and runs_per_day, then
+  column "run" does not exist   HINT: Perhaps you meant to reference the column "stg_batting.runs".
+ipl_tables, same error: stg_batting success, runs_per_day success, top_batters failed
+after the fix, clear only failed: stg_batting try 1, runs_per_day try 1, top_batters success on try 2
+top_batters: V Kohli 9346, RG Sharma 7331, S Dhawan 6769

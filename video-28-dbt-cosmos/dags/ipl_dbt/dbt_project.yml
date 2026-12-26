@@ -1,0 +1,9 @@
+name: ipl
+version: "1.0"
+profile: ipl
+model-paths: ["models"]
+target-path: "/tmp/dbt_target"
+log-path: "/tmp/dbt_logs"
+models:
+  ipl:
+    +materialized: table
