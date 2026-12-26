@@ -1,0 +1,5 @@
+26 Dec 2026
+wait_wrong: Poking for key : s3://ipl/2026/*.json / Success criteria met. Exiting. / match files here: 10
+partner_sends: sent 10 files, now a slow minute / sent 74 files / sent the marker: 2026/_SUCCESS
+wait_right: wait_marker 35.9 s / match files here: 74
+no marker, timeout=60: wait_marker failed (AirflowSensorTimeout), count_files upstream_failed
