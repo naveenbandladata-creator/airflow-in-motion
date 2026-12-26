@@ -1,0 +1,10 @@
+# Ep 29: our own small object storage. It speaks the same language as Amazon S3.
+# S3_KEY and S3_SECRET come from your .env file: choose your own values.
+services:
+  s3:
+    image: chrislusf/seaweedfs:3.99
+    entrypoint: ["sh", "/s3-setup.sh"]
+    environment: {S3_KEY: "${S3_KEY:?}", S3_SECRET: "${S3_SECRET:?}"}
+    volumes: ["./s3-setup.sh:/s3-setup.sh:ro", "s3-data:/data"]
+volumes:
+  s3-data:

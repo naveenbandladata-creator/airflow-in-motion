@@ -1,0 +1,6 @@
+26 Dec 2026
+run for 2026-05-29, seconds after the start: marker 3, scores in staging 14, checked 17, in the real table 18,
+  dbt done 42, Spark done 87, question to Priya 89; highest memory of all containers together: 4215 MB
+run for 2026-05-31: approved, email: V Kohli 75, Washington Sundar 50, VR Iyer 32
+bad score: check_stage failed, everything after it upstream_failed; batting 18768 rows / 381529 runs before and after
+no marker (limit 60 s for the test): wait_marker failed after 72 s, everything after it upstream_failed

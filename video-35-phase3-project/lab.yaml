@@ -1,0 +1,5 @@
+# Only for our lab: a test mailbox. Every email is caught here, nothing leaves the machine.
+services:
+  mailbox:
+    image: axllent/mailpit:v1.27
+    ports: ["8025:8025"]
