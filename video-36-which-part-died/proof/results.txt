@@ -1,0 +1,7 @@
+26-27 Dec 2026
+scheduler stopped: run queued for 48 s, no steps. health: scheduler unhealthy
+worker stopped: run running, step queued. health: all four healthy
+triggerer stopped: wait_10_seconds still deferred after 53 s. health: triggerer unhealthy
+dag processor stopped: new_dag not in the list after 60 s; there 69 s after the start. health: dag_processor unhealthy
+API server stopped: no answer on 8080; the running step finished, "Failed to report terminal task state to supervisor", failed
+time to read one file: hello.py 0.09 s, slow_file.py 2.00 to 2.48 s, after the fix 0.08 s
