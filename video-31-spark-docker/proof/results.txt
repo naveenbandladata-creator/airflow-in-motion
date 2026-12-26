@@ -1,0 +1,7 @@
+26 Dec 2026, worker limit 1000 MB
+heavy_step, three at once: worker memory 646, 882, 999.9 of 1000 MB; one success, two failed:
+  Process terminated by signal. Likely out of memory error (OOM).
+ipl_history_spark: success in 50.8 s, balls: 295732, rows written to all_time_runs: 2959
+  worker memory stays near 763 MB, the Spark container uses up to about 913 MB
+  2016 V Kohli 973 / 2023 Shubman Gill 890 / 2022 JC Buttler 863
+mem_limit="300m": Docker container failed: {'StatusCode': 137}
