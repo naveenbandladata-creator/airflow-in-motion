@@ -1,0 +1,11 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  dags:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build our own image
+        run: docker build -t our-airflow .
+      - name: Every dag must load
+        run: docker run --rm -v "$PWD:/repo:ro" our-airflow bash -c "pip install -q pytest && airflow db migrate > /dev/null && python -m pytest -q -p no:cacheprovider /repo/tests"
