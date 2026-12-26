@@ -1,0 +1,7 @@
+27 Dec 2026
+Airflow 2.11.0: old_report, 21 runs, all success (20 by backfill, 1 by the schedule for 2026-12-25)
+ruff 0.17.8 --select AIR3: 4 findings (AIR311, AIR301, AIR312 twice), 4 fixed, All checks passed!
+airflow db migrate with 3.4.1: 17.5 s; 21 runs, user priya (Admin) and connection ipl_db still there
+runs on 3.4.1: 'next_ds' is undefined / missing 1 required positional argument: 'execution_date' / KeyError 'prev_ds' / then success
+next run, default settings: 2026-12-27, created on 2026-12-27
+next run with create_cron_data_intervals=True (backup restored, migrated again): 2026-12-26, created on 2026-12-27
