@@ -1,0 +1,6 @@
+27 Dec 2026
+airflow.cfg: load_examples = False, docker-compose.yaml: 'true'
+airflow config get-value core load_examples -> true, 141 dags; after docker compose restart -> true
+docker-compose.yaml changed to 'false', docker compose restart -> true
+docker compose up -d -> false, 18 dags
+parallelism: 32, no environment variable, airflow.cfg says 32
