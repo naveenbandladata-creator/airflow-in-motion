@@ -1,0 +1,5 @@
+27 Dec 2026
+scheduler killed 01:44:26; health page: healthy after 10 and 20 s, unhealthy after 30 s, always code 200
+watch.py: 01:44:21 all healthy / 01:45:21 ['scheduler'], mail / 01:48:22 all healthy after the start
+worker replaced, no remote logs: "Could not read served logs: ... Max retries exceeded"
+worker replaced, remote logs: read from s3://ipl/logs/dag_id=hello/..., "hello" is there

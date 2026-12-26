@@ -1,0 +1,6 @@
+# Ep 40, only for the test: the worker keeps its logs on its own disk, like on a real second server
+services:
+  airflow-worker:
+    volumes: ["own-logs:/opt/airflow/logs"]
+volumes:
+  own-logs:
