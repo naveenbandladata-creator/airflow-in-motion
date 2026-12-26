@@ -1,0 +1,6 @@
+26 Dec 2026
+one season (17527 balls):    2188338 letters in the database, 184962 bytes on disk (Postgres compresses it)
+since 2008 (295732 balls):  36581637 letters, 3014031 bytes on disk; the next step took 18.7 s to read and count
+small_return:                     33 letters  "s3://ipl_s3@ipl/clean/2026.json"
+backend with 2 settings:     2188338 letters (nothing changed)
+backend with 3 settings:         119 letters, the balls are in xcom/big_return/.../return_value.json
