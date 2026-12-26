@@ -1,0 +1,14 @@
+executor: KubernetesExecutor
+airflowVersion: "3.4.1"
+defaultAirflowTag: "3.4.1"
+migrateDatabaseJob:
+  useHelmHooks: false
+createUserJob:
+  useHelmHooks: false
+dags:
+  gitSync:
+    enabled: true
+    repo: https://github.com/naveenbandladata-creator/airflow-in-motion.git
+    branch: p4-ep45-airflow-on-kubernetes
+    ref: p4-ep45-airflow-on-kubernetes
+    subPath: video-45-airflow-on-kubernetes/dags
