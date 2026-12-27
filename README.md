@@ -86,12 +86,12 @@ Data: [Cricsheet](https://cricsheet.org) IPL match files, Open Data Commons Attr
 | 39 | [2 Airflow Workers, Same Speed. 4 Limits You Must Know](https://youtu.be/qa5xjjj7aeM) | `p4-ep39-more-workers` |
 | 40 | [Airflow Died at 2 AM and No Alert Came. Watch It from Outside](https://youtu.be/OZ87iJ8-3Eo) | `p4-ep40-health-and-logs` |
 | 41 | [Airflow SSO: Login Works, Screen Is Empty (Keycloak + Group Mapping)](https://youtu.be/kSAQQmaeAnc) | `p4-ep41-company-login` |
-| 42 | One Wrong Digit Deleted Our Airflow History (and the Rescue) | `p4-ep42-backup-clean` |
-| 43 | Changed airflow.cfg and Nothing Happened? This Setting Wins | `p4-ep43-which-setting-wins` |
-| 44 | Airflow 2 to 3 Upgrade: All Checks Passed, Then 3 Errors and a Lost Day | `p4-ep44-upgrade-2-to-3` |
-| 45 | Airflow on Kubernetes: 65 Seconds Instead of 30. Do You Need It? | `p4-ep45-airflow-on-kubernetes` |
-| 46 | We Killed Our Airflow 4 Times. What Saved It (Final Project) | `p4-ep46-we-break-it` |
-| 47 | 10 Airflow Interview Questions: Can You Answer in 5 Seconds? | `p4-ep47-interview-questions` |
+| 42 | [One Wrong Digit Deleted Our Airflow History (and the Rescue)](https://youtu.be/YY8XI99-EDM) | `p4-ep42-backup-clean` |
+| 43 | [Changed airflow.cfg and Nothing Happened? This Setting Wins](https://youtu.be/uWZmumafgdo) | `p4-ep43-which-setting-wins` |
+| 44 | [Airflow 2 to 3 Upgrade: All Checks Passed, Then 3 Errors and a Lost Day](https://youtu.be/9tIU9iYvbUQ) | `p4-ep44-upgrade-2-to-3` |
+| 45 | [Airflow on Kubernetes: 65 Seconds Instead of 30. Do You Need It?](https://youtu.be/a8xFDFhGwMA) | `p4-ep45-airflow-on-kubernetes` |
+| 46 | [We Killed Our Airflow 4 Times. What Saved It (Final Project)](https://youtu.be/gP1IGERw2uE) | `p4-ep46-we-break-it` |
+| 47 | [10 Airflow Interview Questions: Can You Answer in 5 Seconds?](https://youtu.be/Foj5t2b4YWU) | `p4-ep47-interview-questions` |
 
 The `team-project` folder belongs to the Git & GitHub in Motion series.
 Use the branch names in this table. Other `ep15-*` to `ep33-*` branches are from the first version of this series.
